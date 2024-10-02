@@ -196,7 +196,7 @@ Teniendo en cuenta que se invierten de media **5 horas diarias** en tareas relac
 Suponemos un tiempo personal de **15 minutos**. 🕒  
 Finalmente, como hemos indicado con anterioridad, se realizará diariamente un **Sprint Review de 15 minutos** 📝 y además, se llevarán a cabo **Sprints de 7 días**. 📅
 
----
+
 
 ### 🔢 Tabla de Capacidad del Equipo
 
@@ -209,11 +209,13 @@ Finalmente, como hemos indicado con anterioridad, se realizará diariamente un *
 | **Total/Día** |           |                 |                |                     | **6**                      |
 | **Total/Sprint (7 días)** |           |                 |                |                     | **42**                     |
 
+---
+
 # 📝 Priorización de Requisitos
 
 La priorización de los requisitos fue realizada los miembros del equipo basándose en su criterio personal. ⚖️ De acuerdo con su experiencia y juicio, los requisitos se han organizado según su importancia para el desarrollo del proyecto.
 
----
+
 
 ### 📊 Tabla de Priorización
 
@@ -235,6 +237,34 @@ La priorización de los requisitos fue realizada los miembros del equipo basánd
 | R4        | No Estructural | 4                  |
 | R5        | No Estructural | 3                  |
 
+
+
+📋 **Nota**: Esta priorización puede ajustarse conforme avance el desarrollo y surjan nuevas necesidades o ajustes en el proyecto.
+
 ---
 
-🔧 **Nota**: Esta priorización puede ajustarse conforme avance el desarrollo y surjan nuevas necesidades o ajustes en el proyecto.
+# ⏳ Estimación de Requisitos
+
+A continuación se presenta la estimación en horas-esfuerzo para cada uno de los requisitos del proyecto. Esta estimación es aproximada y puede variar según el progreso y las circunstancias del desarrollo.
+
+---
+
+### 🕒 Tabla de Estimación (Horas-Esfuerzo)
+
+| Requisito   | Estimación (horas-esfuerzo) |
+|-------------|-----------------------------|
+| Requisito 1 | 10                          |
+| Requisito 2 | 4                           |
+| Requisito 3 | 6                           |
+| Requisito 4 | 5                           |
+| Requisito 5 | 8                           |
+| Requisito 6 | 6                           |
+| Requisito 7 | 4                           |
+| Requisito 8 | 3                           |
+| Requisito 9 | 6                           |
+| Requisito 10| 3                           |
+| **Total**   | **55**                      |
+
+---
+
+📋 **Nota**: Las estimaciones son aproximaciones iniciales y están sujetas a cambios conforme se obtenga una mayor claridad sobre los detalles de cada requisito.
