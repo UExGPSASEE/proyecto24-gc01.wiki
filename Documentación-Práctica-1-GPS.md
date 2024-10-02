@@ -18,20 +18,20 @@ El equipo de trabajo está formado por:
 
 ## 🚀 Roles en el Proceso de Desarrollo
 
-- **Product Owner**:  
-  Representa al cliente o usuario en el equipo. Define y prioriza las funcionalidades en el **Product Backlog** y asegura que el equipo trabaja en lo que genera mayor valor. En este proyecto, el profesorado de ASEE ocupará este rol.
+- **Product Owner**:
+   Es el representante del cliente o usuario dentro del equipo, define y prioriza las funcionalidades del producto, organizadas en un Product Backlog (especificación de requisitos). Asegura que el equipo trabaja en lo que genera mayor valor para el producto que se está desarrollando. Se encarga de gestionar los requerimientos y de estar en contacto constante con las partes interesadas para ajustar el backlog según las necesidades que se vayan requiriendo durante el proceso. Define y comunica la visión del producto y los objetivos del proyecto. En este caso, este rol ya estaría ocupado por el profesorado de la asignatura de **ASEE**.
 
-- **Scrum Master**:  
-  Coordina el equipo y el proceso Scrum. Elimina impedimentos y asegura que el equipo siga las prácticas de Scrum. En este caso, será un rol complementario al de Developer y será representativo.
+- **Scrum Master**:
+   Es el coordinador del equipo y del proceso Scrum. Ayuda al equipo a seguir las prácticas y valores de Scrum, garantizando que el marco ágil sea bien entendido y ejecutado. Elimina impedimentos o barreras que dificulten el trabajo del equipo. Fomenta la autoorganización del equipo y asegura que este sea eficiente. Además de que en el contexto de este proceso de desarrollo, el Scrum Master será un rol complementario a Developer, de modo que este rol se tratará de algo meramente representativo.
 
-- **Developer**:  
-  Encargado de convertir los requerimientos del Product Backlog en incrementos funcionales de alta calidad. Colabora con el equipo para completar tareas durante los sprints.
+- **Developer**:
+   Es parte del equipo de desarrollo y se encarga de convertir los requerimientos del **Product Backlog** en incrementos de producto funcionales y de alta calidad. Trabaja en equipo para completar las tareas durante el sprint. Colabora en la estimación de tiempos y en la definición técnica de las tareas. Aporta soluciones técnicas y da retroalimentación sobre la viabilidad de las funcionalidades planteadas.
 
 ---
 
 # 📋 Modelo del Proceso de Desarrollo
 
-Hemos decidido utilizar el modelo **Scrum** debido a que es ampliamente conocido por el equipo. Además, Scrum promueve la colaboración, adaptación continua y entrega incremental de valor, siendo ideal para gestionar proyectos complejos de manera ágil y eficiente.
+Hemos decidido usar el modelo de desarrollo **Scrum** porque es un enfoque ampliamente conocido y comprendido por el equipo, lo que facilita una adopción rápida y eficiente. Además, Scrum es un modelo puntero en el desarrollo ágil de proyectos, ya que promueve la colaboración, la adaptación continua y la entrega incremental de valor. Su estructura flexible permite gestionar de manera efectiva proyectos complejos, lo que garantiza una mayor agilidad y capacidad de respuesta ante cambios y necesidades emergentes, optimizando así el rendimiento y la satisfacción del cliente.
 
 ---
 
@@ -53,7 +53,7 @@ Hemos decidido utilizar el modelo **Scrum** debido a que es ampliamente conocido
 
 # 💡 Definición de la Idea o Producto
 
-El producto a desarrollar es un sistema de reproducción y gestión de contenidos audiovisuales (películas, series, documentales), basado en una arquitectura de microservicios y componentes.
+El producto a desarrollar consiste en un sistema, basado en microservicios y componentes, de reproducción de contenidos audiovisuales como pueden ser películas, series o documentales, y la gestión de estos.
 
 ---
 
@@ -104,19 +104,19 @@ El producto a desarrollar es un sistema de reproducción y gestión de contenido
 ## Requisitos No Funcionales
 
 1. **Escalabilidad**  
-   La plataforma debe manejar un creciente número de usuarios y contenido sin afectar el rendimiento.
+   La plataforma debe ser capaz de manejar un creciente número de usuarios y contenido sin comprometer el rendimiento. A medida que aumenta la demanda, debe poder añadir servidores y recursos adicionales sin interrupciones significativas.
 
 2. **Disponibilidad**  
-   El sistema debe garantizar un tiempo de actividad del 99.9%, minimizando tiempos de inactividad.
+   La plataforma debe estar disponible para los usuarios al menos el 99.9% del tiempo, minimizando tiempos de inactividad planificados y no planificados para asegurar una experiencia ininterrumpida.
 
 3. **Seguridad de los datos**  
-   Se deben implementar medidas de seguridad para proteger la información personal y de pago de los usuarios.
+   La plataforma debe implementar medidas de seguridad sólidas para proteger la información personal y de pago de los usuarios, así como el contenido multimedia, frente a accesos no autorizados, piratería o ataques cibernéticos.
 
 4. **Rendimiento**  
-   El contenido multimedia debe cargarse sin retrasos, optimizando la calidad de reproducción.
+   El contenido multimedia debe cargarse y reproducirse sin retrasos perceptibles, incluso en conexiones de baja velocidad, optimizando el uso del ancho de banda y permitiendo la reproducción en múltiples calidades (HD, 4K, etc.).
 
 5. **Compatibilidad multiplataforma**  
-   La plataforma debe funcionar en diversos dispositivos y sistemas operativos, asegurando una experiencia uniforme.
+   La plataforma debe ser compatible con una amplia gama de dispositivos (móviles, tabletas, televisores inteligentes, consolas de juegos, ordenadores) y sistemas operativos (iOS, Android, Windows, macOS, etc.), asegurando una experiencia uniforme en todos ellos.
 
 ---
 
@@ -130,36 +130,36 @@ El producto a desarrollar es un sistema de reproducción y gestión de contenido
   - (R2) Filtrar contenido por género
 
 - (R7) Editar información del contenido existente depende de:
-  - (R6) Añadir nuevo contenido
+  - (R6) Añadir nuevo contenido: para que se puedan editar datos de una película o serie, primero debe haber sido añadida a la plataforma.
 
 - (R8) Eliminar contenido obsoleto o no disponible depende de:
-  - (R6) Añadir nuevo contenido
+  - (R6) Añadir nuevo contenido: sólo se puede eliminar contenido si existe previamente en la plataforma.
 
 - (R10) Visualizar reseñas de los usuarios depende de:
-  - (R9) Gestionar reseñas y calificaciones de los usuarios
+  - (R9) Gestionar reseñas y calificaciones de los usuarios: para que los usuarios puedan ver las reseñas, primero deben estar disponibles, y esto implica una moderación para evitar reseñas inadecuadas.
 
 ### Complementariedad
 
 - (R2) Filtrar contenido por género complementa:
-  - (R3) Buscar contenido por título, actores o directores
+  - (R3) Buscar contenido por título, actores o directores: el filtrado por género ayuda a acotar las búsquedas, complementando la búsqueda por título, actores o directores.
 
 - (R9) Gestionar reseñas y calificaciones complementa:
-  - (R10) Visualizar reseñas de los usuarios
+  - (R10) Visualizar reseñas de los usuarios: para que las reseñas que ven los usuarios sean útiles y adecuadas, deben ser gestionadas y moderadas correctamente.
 
 - (R6) Añadir nuevo contenido complementa:
-  - (R5) Crear y gestionar perfiles personalizados
+  - (R5) Crear y gestionar perfiles personalizados: a medida que se añade nuevo contenido, la plataforma puede ajustar las recomendaciones basadas en los perfiles personalizados.
 
 ### Secuencia
 
 - (R6) Añadir nuevo contenido precede a:
   - (R7) Editar información del contenido existente
-  - (R8) Eliminar contenido obsoleto o no disponible
+  - (R8) Eliminar contenido obsoleto o no disponible: ambos requieren que el contenido ya esté en la plataforma.
 
 - (R4) Añadir contenido a una lista de "Favoritos" precede a:
-  - (R5) Crear y gestionar perfiles personalizados
+  - (R5) Crear y gestionar perfiles personalizados: cada perfil podrá gestionar su propia lista de favoritos o contenido guardado.
 
 - (R9) Gestionar reseñas precede a:
-  - (R10) Visualizar reseñas de los usuarios
+  - (R10) Visualizar reseñas de los usuarios: la moderación y gestión de las reseñas deben estar en marcha antes de que los usuarios puedan ver las reseñas en la plataforma.
 
 ---
 
@@ -168,12 +168,12 @@ El producto a desarrollar es un sistema de reproducción y gestión de contenido
 Tras analizar los requisitos, identificamos los siguientes como **requisitos épicos**:
 
 1. **Reproducir contenido multimedia (R1)**:  
-   Incluye múltiples tareas como la reproducción en distintos dispositivos, manejo de diferentes calidades y compatibilidad con formatos de vídeo.
+   Este requisito abarca muchas tareas, ya que implica asegurar que los usuarios puedan reproducir videos en diferentes dispositivos como móviles, tabletas, televisores y ordenadores. Además, se debe tener en cuenta la calidad de la reproducción, la estabilidad en diferentes tipos de conexión a Internet y la compatibilidad con diversos formatos de vídeo. También incluye la interacción con funciones como el soporte de subtítulos y audio en múltiples idiomas.
 
 2. **Crear y gestionar perfiles personalizados (R5)**:  
-   Implica gestionar diferentes perfiles en una cuenta, cada uno con sus propias preferencias, recomendaciones y listas.
+   Este requisito implica una funcionalidad compleja. Permitir a cada usuario de una cuenta crear su propio perfil y gestionar sus preferencias afecta varios aspectos de la plataforma. Cada perfil tiene su propio historial, recomendaciones personalizadas y listas de favoritos. Además, puede haber controles parentales, lo que añade una capa de complejidad adicional. Este proceso implica gestionar información personal de cada perfil y cómo interactúa con el contenido ofrecido por la plataforma.
 
 3. **Añadir nuevo contenido (R6)**:  
-   Abarca la gestión de derechos, clasificación por edad, sinopsis, metadatos y la integración del contenido en el sistema de recomendaciones.
+   La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar los derechos de distribución, clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. También requiere la gestión de licencias y restricciones geográficas. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
 
-Estos requisitos épicos deben subdividirse en tareas más pequeñas para su correcta implementación.
+Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la plataforma y requerir subdivisiones en tareas más pequeñas. Cada uno de ellos impacta significativamente en la experiencia del usuario y requiere una planificación cuidadosa para su implementación efectiva.
