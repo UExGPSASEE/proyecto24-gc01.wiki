@@ -265,6 +265,6 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 | Requisito 10| 3                           |
 | **Total**   | **55**                      |
 
----
+
 
 📋 **Nota**: Las estimaciones son aproximaciones iniciales y están sujetas a cambios conforme se obtenga una mayor claridad sobre los detalles de cada requisito.
