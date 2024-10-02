@@ -187,3 +187,54 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 
 
 Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la plataforma y requerir subdivisiones en tareas más pequeñas. Cada uno de ellos impacta significativamente en la experiencia del usuario y requiere una planificación cuidadosa para su implementación efectiva.
+
+---
+
+# 🧠 Cálculo de Capacidad del Equipo
+
+Teniendo en cuenta que se invierten de media **5 horas diarias** en tareas relacionadas con la universidad y que son **5 asignaturas**, se obtienen aproximadamente **2 horas diarias** dedicadas a **GPS**. 📚  
+Suponemos un tiempo personal de **15 minutos**. 🕒  
+Finalmente, como hemos indicado con anterioridad, se realizará diariamente un **Sprint Review de 15 minutos** 📝 y además, se llevarán a cabo **Sprints de 7 días**. 📅
+
+---
+
+### 🔢 Tabla de Capacidad del Equipo
+
+| Nombre   | Horas/Día | Otros proyectos | Tiempo Persona | Actividades Gestión | Horas-Esfuerzo Disponible |
+|----------|-----------|-----------------|----------------|---------------------|---------------------------|
+| Aaron    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
+| David    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
+| Guillermo   | 5         | 3               | 0.25           | 0.25                | 1.5                       |
+| Ángel    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
+| **Total/Día** |           |                 |                |                     | **6**                      |
+| **Total/Sprint (7 días)** |           |                 |                |                     | **42**                     |
+
+# 📝 Priorización de Requisitos
+
+La priorización de los requisitos fue realizada los miembros del equipo basándose en su criterio personal. ⚖️ De acuerdo con su experiencia y juicio, los requisitos se han organizado según su importancia para el desarrollo del proyecto.
+
+---
+
+### 📊 Tabla de Priorización
+
+| Requisito | Tipo           | Prioridad (0 - 10) |
+|-----------|----------------|--------------------|
+| R1        | Estructural    | 9                  |
+| R2        | Estructural    | 3                  |
+| R3        | Estructural    | 5                  |
+| R4        | Estructural    | 4                  |
+| R5        | Estructural    | 6                  |
+| R6        | Estructural    | 10                 |
+| R7        | Estructural    | 9                  |
+| R8        | Estructural    | 7                  |
+| R9        | Estructural    | 4                  |
+| R10       | Estructural    | 2                  |
+| R1        | No Estructural | 2                  |
+| R2        | No Estructural | 8                  |
+| R3        | No Estructural | 2                  |
+| R4        | No Estructural | 4                  |
+| R5        | No Estructural | 3                  |
+
+---
+
+🔧 **Nota**: Esta priorización puede ajustarse conforme avance el desarrollo y surjan nuevas necesidades o ajustes en el proyecto.
