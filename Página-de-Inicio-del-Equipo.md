@@ -4,7 +4,10 @@
 
 Somos un equipo de cuatro miembros apasionados por el desarrollo de software y comprometidos con el éxito del proyecto:
 
-
+- **Aaron Manzano Mateos**
+- **David Gordillo Burrero**
+- **Guillermo Bermejo Babiano**
+- **Ángel Macías Barro**
 
 ---
 
@@ -20,10 +23,5 @@ Estamos desarrollando un sistema basado en microservicios para la reproducción 
 
 ---
 
-## 📞 Contacto
-
-Para más información o preguntas, no dudes en ponerte en contacto con nosotros a través de [correo electrónico](mailto:tu-email@example.com) o en nuestras redes sociales. 🌐
-
----
 
 👥 **¡Estamos emocionados de embarcarnos en este viaje y contribuir al desarrollo de un producto innovador!**
