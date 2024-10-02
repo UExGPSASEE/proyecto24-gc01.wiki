@@ -1,6 +1,6 @@
 ## 📅 Información Adicional
 
-- **Créditos**: Agradecimientos a todos los colaboradores y al profesorado de la asignatura de ASEE. 🙌
+- **Créditos**: Agradecimientos a todos los colaboradores y al profesorado de la asignatura de ASEE y GPS. 🙌
 
 ---
 
