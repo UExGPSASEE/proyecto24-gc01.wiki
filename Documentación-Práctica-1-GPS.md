@@ -170,10 +170,18 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 1. **Reproducir contenido multimedia (R1)**:  
    Este requisito abarca muchas tareas, ya que implica asegurar que los usuarios puedan reproducir videos en diferentes dispositivos como móviles, tabletas, televisores y ordenadores. Además, se debe tener en cuenta la calidad de la reproducción, la estabilidad en diferentes tipos de conexión a Internet y la compatibilidad con diversos formatos de vídeo. También incluye la interacción con funciones como el soporte de subtítulos y audio en múltiples idiomas.
 
-2. **Crear y gestionar perfiles personalizados (R5)**:  
+2. **Adición de contenido (R7)**:  
+
+   La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar los derechos de distribución, clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. También requiere la gestión de licencias y restricciones geográficas. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
+
+3. **Administración de contenido (R7 y R9)**:  
+
+4. **Funcionalidades personales (R3, R4, R5)**:
    Este requisito implica una funcionalidad compleja. Permitir a cada usuario de una cuenta crear su propio perfil y gestionar sus preferencias afecta varios aspectos de la plataforma. Cada perfil tiene su propio historial, recomendaciones personalizadas y listas de favoritos. Además, puede haber controles parentales, lo que añade una capa de complejidad adicional. Este proceso implica gestionar información personal de cada perfil y cómo interactúa con el contenido ofrecido por la plataforma.
 
-3. **Añadir nuevo contenido (R6)**:  
-   La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar los derechos de distribución, clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. También requiere la gestión de licencias y restricciones geográficas. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
+5. **Filtrado por géneros (R2)**:
+
+6. **Gestión de reseñas de usuario (R9 y R10)**:
+
 
 Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la plataforma y requerir subdivisiones en tareas más pequeñas. Cada uno de ellos impacta significativamente en la experiencia del usuario y requiere una planificación cuidadosa para su implementación efectiva.
