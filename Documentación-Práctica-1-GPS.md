@@ -168,23 +168,22 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
 Tras analizar los requisitos, identificamos los siguientes como **requisitos épicos**:
 
 1. **Reproducir contenido multimedia (R1)**:  
-   Este requisito abarca muchas tareas, ya que implica asegurar que los usuarios puedan reproducir videos en diferentes dispositivos como móviles, tabletas, televisores y ordenadores. Además, se debe tener en cuenta la calidad de la reproducción, la estabilidad en diferentes tipos de conexión a Internet y la compatibilidad con diversos formatos de vídeo. También incluye la interacción con funciones como el soporte de subtítulos y audio en múltiples idiomas.
+   Este requisito abarca muchas tareas, ya que implica asegurar que los usuarios puedan reproducir videos en diferentes dispositivos como móviles, tabletas, televisores y ordenadores.
 
 2. **Adición de contenido (R7)**:  
+   La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar las clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
 
-   La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar los derechos de distribución, clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. También requiere la gestión de licencias y restricciones geográficas. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
+3. **Administración de contenido (R7 y R9)**:
+   Este requisito implica gestionar y organizar el contenido ya existente en la plataforma, incluyendo actualizaciones, eliminación de contenido, modificación de metadatos (títulos, descripciones, clasificaciones, etc.) y la categorización correcta. También incluye herramientas para el análisis de consumo y el rendimiento del contenido.
 
-3. **Administración de contenido (R7 y R9)**: 
-Este requisito implica gestionar y organizar el contenido ya existente en la plataforma, incluyendo actualizaciones, eliminación de contenido, modificación de metadatos (títulos, descripciones, clasificaciones, etc.) y la categorización correcta. También incluye herramientas para el análisis de consumo y el rendimiento del contenido.
-
-4. **Funcionalidades personales (R3, R4, R5)**: Este requisito epico engloba los requisitos de búsqueda de contenido por diferentes parámetros, adición de contenido a listas de favoritos o ver más tarde y creación y gestión de perfiles personalizados.
-Este requisito implica una funcionalidad compleja. Permitir a cada usuario de una cuenta crear su propio perfil y gestionar sus preferencias afecta varios aspectos de la plataforma. Cada perfil tiene su propio historial, recomendaciones personalizadas y listas de favoritos. Además, puede haber controles parentales, lo que añade una capa de complejidad adicional. Este proceso implica gestionar información personal de cada perfil y cómo interactúa con el contenido ofrecido por la plataforma.
+4. **Funcionalidades personales (R3, R4, R5)**:
+   Este requisito épico engloba los requisitos de búsqueda de contenido por diferentes parámetros, adición de contenido a listas de favoritos o ver más tarde y creación y gestión de perfiles personalizados.
 
 5. **Filtrado por géneros (R2)**:
-Este requisito se refiere a la capacidad de los usuarios de filtrar contenido según sus preferencias, como por géneros, tipos de contenido (películas, series, documentales) o cualquier otra característica relevante. Este filtrado debe ser intuitivo y permitir a los usuarios encontrar fácilmente el contenido que les interese.
+   Este requisito se refiere a la capacidad de los usuarios de filtrar contenido según sus preferencias, como por géneros, tipos de contenido (películas, series, documentales) o cualquier otra característica relevante. Este filtrado debe ser intuitivo y permitir a los usuarios encontrar fácilmente el contenido que les interese.
 
 6. **Gestión de reseñas de usuario (R9 y R10)**:
-Este requisito implica permitir a los usuarios escribir reseñas, editarlas y/o borrarlas, además otorgar calificaciones al contenido. También abarca la moderación de las reseñas para mantener la calidad y el respeto dentro de la comunidad, así como la visualización y filtrado de reseñas por relevancia o utilidad.
+   Este requisito implica permitir a los usuarios escribir reseñas, editarlas y/o borrarlas, además otorgar calificaciones al contenido. También abarca la moderación de las reseñas para mantener la calidad y el respeto dentro de la comunidad, así como la visualización y filtrado de reseñas por relevancia o utilidad.
 
 
 Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la plataforma y requerir subdivisiones en tareas más pequeñas. Cada uno de ellos impacta significativamente en la experiencia del usuario y requiere una planificación cuidadosa para su implementación efectiva.
