@@ -12,4 +12,4 @@
 
 ---
 
-**© 2024 Team GC01. Todos los derechos reservados.**
+**© 2024 GC01. Todos los derechos reservados.**
