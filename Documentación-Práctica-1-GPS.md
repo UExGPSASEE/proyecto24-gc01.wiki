@@ -170,7 +170,7 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 1. **Reproducir contenido multimedia (R1)**:  
    Este requisito abarca muchas tareas, ya que implica asegurar que los usuarios puedan reproducir videos en diferentes dispositivos como móviles, tabletas, televisores y ordenadores.
 
-2. **Adición de contenido (R7)**:  
+2. **Adición de contenido (R6)**:  
    La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar las clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
 
 3. **Administración de contenido (R7 y R8)**:  
