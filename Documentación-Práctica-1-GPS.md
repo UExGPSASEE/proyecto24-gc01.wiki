@@ -173,7 +173,7 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 2. **Adición de contenido (R7)**:  
    La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar las clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
 
-3. **Administración de contenido (R7 y R9)**:  
+3. **Administración de contenido (R7 y R8)**:  
    Este requisito implica gestionar y organizar el contenido ya existente en la plataforma, incluyendo actualizaciones, eliminación de contenido, modificación de metadatos (títulos, descripciones, clasificaciones, etc.) y la categorización correcta. También incluye herramientas para el análisis de consumo y el rendimiento del contenido.
 
 4. **Funcionalidades personales (R3, R4, R5)**:  
