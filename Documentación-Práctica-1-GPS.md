@@ -18,13 +18,13 @@ El equipo de trabajo está formado por:
 
 ## 🚀 Roles en el Proceso de Desarrollo
 
-- **Product Owner**:
+- **Product Owner**:  
    Es el representante del cliente o usuario dentro del equipo, define y prioriza las funcionalidades del producto, organizadas en un Product Backlog (especificación de requisitos). Asegura que el equipo trabaja en lo que genera mayor valor para el producto que se está desarrollando. Se encarga de gestionar los requerimientos y de estar en contacto constante con las partes interesadas para ajustar el backlog según las necesidades que se vayan requiriendo durante el proceso. Define y comunica la visión del producto y los objetivos del proyecto. En este caso, este rol ya estaría ocupado por el profesorado de la asignatura de **ASEE**.
 
-- **Scrum Master**:
+- **Scrum Master**:  
    Es el coordinador del equipo y del proceso Scrum. Ayuda al equipo a seguir las prácticas y valores de Scrum, garantizando que el marco ágil sea bien entendido y ejecutado. Elimina impedimentos o barreras que dificulten el trabajo del equipo. Fomenta la autoorganización del equipo y asegura que este sea eficiente. Además de que en el contexto de este proceso de desarrollo, el Scrum Master será un rol complementario a Developer, de modo que este rol se tratará de algo meramente representativo.
 
-- **Developer**:
+- **Developer**:  
    Es parte del equipo de desarrollo y se encarga de convertir los requerimientos del **Product Backlog** en incrementos de producto funcionales y de alta calidad. Trabaja en equipo para completar las tareas durante el sprint. Colabora en la estimación de tiempos y en la definición técnica de las tareas. Aporta soluciones técnicas y da retroalimentación sobre la viabilidad de las funcionalidades planteadas.
 
 ---
@@ -173,16 +173,16 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 2. **Adición de contenido (R7)**:  
    La adición de nuevo contenido no es simplemente subir películas o series a la plataforma. Este proceso incluye gestionar las clasificaciones por edad, géneros, sinopsis, imágenes, tráileres, y otros metadatos. La integración con el sistema de recomendación y perfiles también es clave para garantizar que el nuevo contenido se ofrezca correctamente a los usuarios adecuados.
 
-3. **Administración de contenido (R7 y R9)**:
+3. **Administración de contenido (R7 y R9)**:  
    Este requisito implica gestionar y organizar el contenido ya existente en la plataforma, incluyendo actualizaciones, eliminación de contenido, modificación de metadatos (títulos, descripciones, clasificaciones, etc.) y la categorización correcta. También incluye herramientas para el análisis de consumo y el rendimiento del contenido.
 
-4. **Funcionalidades personales (R3, R4, R5)**:
+4. **Funcionalidades personales (R3, R4, R5)**:  
    Este requisito épico engloba los requisitos de búsqueda de contenido por diferentes parámetros, adición de contenido a listas de favoritos o ver más tarde y creación y gestión de perfiles personalizados.
 
-5. **Filtrado por géneros (R2)**:
+5. **Filtrado por géneros (R2)**:  
    Este requisito se refiere a la capacidad de los usuarios de filtrar contenido según sus preferencias, como por géneros, tipos de contenido (películas, series, documentales) o cualquier otra característica relevante. Este filtrado debe ser intuitivo y permitir a los usuarios encontrar fácilmente el contenido que les interese.
 
-6. **Gestión de reseñas de usuario (R9 y R10)**:
+6. **Gestión de reseñas de usuario (R9 y R10)**:  
    Este requisito implica permitir a los usuarios escribir reseñas, editarlas y/o borrarlas, además otorgar calificaciones al contenido. También abarca la moderación de las reseñas para mantener la calidad y el respeto dentro de la comunidad, así como la visualización y filtrado de reseñas por relevancia o utilidad.
 
 
