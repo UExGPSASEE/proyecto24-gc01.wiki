@@ -17,6 +17,12 @@ El equipo sigue la metodología **Scrum** para el desarrollo ágil del proyecto,
 
 ---
 
+## 📞 Contacto
+
+Para más información o preguntas, no dudes en ponerte en contacto con nosotros a través de [nuestro canal de discord](mailto:tu-email@example.com)
+
+---
+
 ## 🚀 Visión del Proyecto
 
 Estamos desarrollando un sistema basado en microservicios para la reproducción y gestión de contenidos audiovisuales como películas, series y documentales. 🎬
