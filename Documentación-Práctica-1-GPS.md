@@ -14,7 +14,7 @@ El equipo de trabajo está formado por:
 - **Guillermo Bermejo Babiano**
 - **Ángel Macías Barro**
 
-*Asignación de roles próximamente.*
+*Los roles en nuestro equipo serán dinámicos, por lo que iremos rotando a medida que se desarrolle el proyecto*
 
 ## 🚀 Roles en el Proceso de Desarrollo
 
@@ -25,7 +25,7 @@ El equipo de trabajo está formado por:
    Es el coordinador del equipo y del proceso Scrum. Ayuda al equipo a seguir las prácticas y valores de Scrum, garantizando que el marco ágil sea bien entendido y ejecutado. Elimina impedimentos o barreras que dificulten el trabajo del equipo. Fomenta la autoorganización del equipo y asegura que este sea eficiente. Además de que en el contexto de este proceso de desarrollo, el Scrum Master será un rol complementario a Developer, de modo que este rol se tratará de algo meramente representativo.
 
 - **Developer**:  
-   Es parte del equipo de desarrollo y se encarga de convertir los requerimientos del **Product Backlog** en incrementos de producto funcionales y de alta calidad. Trabaja en equipo para completar las tareas durante el sprint. Colabora en la estimación de tiempos y en la definición técnica de las tareas. Aporta soluciones técnicas y da retroalimentación sobre la viabilidad de las funcionalidades planteadas.
+   Es parte del equipo de desarrollo y se encarga de convertir los requerimientos del **Product Backlog** en incrementos de producto funcionales y de alta calidad. Trabaja en equipo para completar las tareas durante el sprint. Colabora en la estimación de tiempos y en la definición técnica de las tareas. Aporta soluciones técnicas y da retroalimentación sobre la viabilidad de las funcionalidades planteadas. En el caso de nuestro equipo tendremos un **Developer Senior** y un **Developer Junior**.
 
 ---
 
@@ -187,6 +187,46 @@ Tras analizar los requisitos, identificamos los siguientes como **requisitos ép
 
 
 Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la plataforma y requerir subdivisiones en tareas más pequeñas. Cada uno de ellos impacta significativamente en la experiencia del usuario y requiere una planificación cuidadosa para su implementación efectiva.
+
+---
+
+### Requisitos épicos y sus historias de usuario
+
+#### Reproducir contenido multimedia (R1):
+- Seleccionar contenido para reproducir
+- Controlar parámetros de reproducción
+- Ajustar calidad de reproducción
+- Continuar desde donde lo dejé
+- Reproducción automática
+
+#### Adición de contenido (R6):
+- Añadir nuevo contenido al catálogo (Películas y series)
+- Asignar metadatos* al contenido (Título, Portada, etc.)
+
+#### Administración de contenido (R7 y R8):
+- Editar detalles del contenido existente (metadatos)
+- Eliminar contenido del catálogo
+- Gestionar el estado del contenido (en revisión, aprobado, rechazado)
+
+#### Funcionalidades personales (R3, R4, R5):
+- Buscar contenido por parámetro (título, actor, director)
+- Añadir contenido a "Favoritos"
+- Añadir contenido a "Ver más tarde"
+- Gestionar listas de "Favoritos" y "Ver más tarde"
+- Crear un perfil personalizado
+- Gestionar varios perfiles personalizados en una cuenta
+- Cambiar de perfil
+- Recibir recomendaciones personalizadas por perfil
+- Mostrar lista de "Visto recientemente"
+
+#### Filtrado por géneros (R2):
+- Filtrar contenido por uno o varios géneros específicos
+- Ver una lista de géneros
+
+#### Gestión de reseñas (R9, R10):
+- Escribir una reseña para un contenido (pública o anónima)
+- Calificar un contenido (estrellas, like, etc.)
+- Ver reseñas de otros usuarios
 
 ---
 
