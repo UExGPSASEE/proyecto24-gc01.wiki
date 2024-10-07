@@ -326,5 +326,3 @@ Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuen
 
 #### Sprint 4: R9 y R10
 - Desarrollo de función de filtrado por géneros y gestión de reseñas.
-
----
