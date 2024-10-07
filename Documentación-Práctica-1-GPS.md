@@ -190,7 +190,7 @@ Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la p
 
 ---
 
-### Requisitos épicos y sus historias de usuario
+# 🎯 Requisitos épicos y sus historias de usuario
 
 #### Reproducir contenido multimedia (R1):
 - Seleccionar contenido para reproducir
