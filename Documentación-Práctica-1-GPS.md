@@ -224,7 +224,6 @@ Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la p
 - Ver una lista de géneros
 
 #### Gestión de reseñas (R9, R10):
-- Escribir una reseña para un contenido (pública o anónima)
 - Calificar un contenido (estrellas, like, etc.)
 - Ver reseñas de otros usuarios
 
@@ -280,7 +279,6 @@ La priorización de los requisitos fue realizada los miembros del equipo basánd
 | R5        | No Estructural | 3                  |
 
 
-
 📋 **Nota**: Esta priorización puede ajustarse conforme avance el desarrollo y surjan nuevas necesidades o ajustes en el proyecto.
 
 ---
@@ -307,8 +305,25 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 | Requisito 10| 3                           |
 | **Total**   | **55**                      |
 
-
 ---
 
 # 🤝 Decisiones de equipo
+
+En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto.
+
+### 🗓️ Planificación de Sprints
+
+Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuenta el tiempo de desarrollo que tenemos y la **prioridad de cada requisito**. Esta planificación también se realizó considerando la **similitud** entre los requisitos para facilitar su desarrollo conjunto.
+
+#### Sprint 1: R1 y R6
+- Desarrollo de reproductor y de función de adición de contenido.
+
+#### Sprint 2: R7 y R8
+- Desarrollo de funcionalidades para administración de contenidos.
+
+#### Sprint 3: R3, R4 y R5
+- Desarrollo de funcionalidades personales.
+
+#### Sprint 4: R9 y R10
+- Desarrollo de función de filtrado por géneros y gestión de reseñas.
 
