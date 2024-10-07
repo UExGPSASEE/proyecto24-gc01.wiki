@@ -228,7 +228,7 @@ Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la p
 - Calificar un contenido (estrellas, like, etc.)
 - Ver reseñas de otros usuarios
 
-*Metadatos: titulo, imágenes, visible (fecha publicación), sinopsis, género, calificación, numero de visualizaciones, lista de reseñas, director, actores.
+*<u>metadatos</u>: titulo, imágenes, visible (fecha publicación), sinopsis, género, calificación, numero de visualizaciones, lista de reseñas, director, actores.
 
 ---
 
