@@ -339,6 +339,8 @@ Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuen
 
 # 💰 Coste del proyecto
 
+Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **3308,88€**
+
 ---
 
 # 📝 Conclusiones sobre la planificación
