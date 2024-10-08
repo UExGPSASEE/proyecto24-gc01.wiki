@@ -61,7 +61,20 @@ Hemos decidido usar el modelo de desarrollo **Scrum** porque es un enfoque ampli
 
 # 🤝 Decisiones de equipo
 
-En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto.
+En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto. La justificación de los costes por hora se basa en la responsabilidad y experiencia de cada rol:
+
+1. **David Gordillo Burrero (Product Owner)** – **80 €/hora**  
+   Gestiona los requisitos y toma decisiones estratégicas, asegurando el valor del producto.
+
+2. **Aaron Manzano Mateos (Scrum Master)** – **60 €/hora**  
+   Facilita el proceso Scrum y asegura la colaboración del equipo, eliminando impedimentos.
+
+3. **Guillermo Bermejo Babiano (Developer Senior)** – **40 €/hora**  
+   Implementa tareas técnicas complejas, aprovechando su experiencia en desarrollo.
+
+4. **Ángel Macías Barro (Developer Junior)** – **40 €/hora**  
+   Desarrollador con menos experiencia, pero con responsabilidades importantes en el desarrollo técnico.
+
 
 ### 🗓️ Planificación de Sprints
 
@@ -109,7 +122,7 @@ Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuen
 
 # 💰 Coste del proyecto
 
-Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **3308,88€**
+Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **4015€**
 
 ---
 
