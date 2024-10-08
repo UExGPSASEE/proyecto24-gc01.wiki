@@ -45,7 +45,7 @@ Hemos decidido usar el modelo de desarrollo **Scrum** porque es un enfoque ampli
 
 # 🔄 Definición del Proceso de Desarrollo
 
-1. **Asignación de roles**: Se definirán los roles de los miembros del equipo.
+1. **Asignación de roles**: Se definirán los roles de los miembros del equipo. En el caso de nuestro equipo, los roles serán **dinámicos** e iremos rotando cada rol.
 2. **Sprints**: Se trabajará con sprints de una semana de duración.
 3. **Artefactos de Scrum**:
    - **Product Backlog**: Especificación de requisitos que incluyen las funcionalidades necesarias.
@@ -56,6 +56,40 @@ Hemos decidido usar el modelo de desarrollo **Scrum** porque es un enfoque ampli
    - **Sprint Planning**: Planificación de las tareas para el próximo sprint.
    - **Sprint Review**: Revisión del incremento desarrollado, con retroalimentación del equipo.
    - **Sprint Retrospective**: Evaluación del sprint para identificar mejoras en el proceso.
+
+---
+
+# 🤝 Decisiones de equipo
+
+En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto.
+
+### 🗓️ Planificación de Sprints
+
+Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuenta el tiempo de desarrollo que tenemos y la **prioridad de cada requisito**. Esta planificación también se realizó considerando la **similitud** entre los requisitos para facilitar su desarrollo conjunto.
+
+#### Sprint 1: R1 y R6
+- Desarrollo de reproductor y de función de adición de contenido.
+
+#### Sprint 2: R7 y R8
+- Desarrollo de funcionalidades para administración de contenidos.
+
+#### Sprint 3: R3, R4 y R5
+- Desarrollo de funcionalidades personales.
+
+#### Sprint 4: R9 y R10
+- Desarrollo de función de filtrado por géneros y gestión de reseñas.
+
+---
+
+# 💰 Coste del proyecto
+
+Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **3308,88€**
+
+---
+
+# 📝 Conclusiones sobre la planificación
+
+En base a los plazos definidos (4 semanas) y a la estimación de horas por requisito realizada con *Project Libre*, podemos concluir que la **planificación es adecuada** para alcanzar los objetivos del proyecto. Cada sprint ha sido diseñado teniendo en cuenta la prioridad de los requisitos y la similitud entre las funcionalidades, lo que nos permite optimizar el tiempo de desarrollo y garantizar la entrega dentro del plazo previsto.
 
 ---
 
@@ -312,37 +346,3 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 | Requisito 9 | 6                           |
 | Requisito 10| 3                           |
 | **Total**   | **55**                      |
-
----
-
-# 🤝 Decisiones de equipo
-
-En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto.
-
-### 🗓️ Planificación de Sprints
-
-Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuenta el tiempo de desarrollo que tenemos y la **prioridad de cada requisito**. Esta planificación también se realizó considerando la **similitud** entre los requisitos para facilitar su desarrollo conjunto.
-
-#### Sprint 1: R1 y R6
-- Desarrollo de reproductor y de función de adición de contenido.
-
-#### Sprint 2: R7 y R8
-- Desarrollo de funcionalidades para administración de contenidos.
-
-#### Sprint 3: R3, R4 y R5
-- Desarrollo de funcionalidades personales.
-
-#### Sprint 4: R9 y R10
-- Desarrollo de función de filtrado por géneros y gestión de reseñas.
-
----
-
-# 💰 Coste del proyecto
-
-Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **3308,88€**
-
----
-
-# 📝 Conclusiones sobre la planificación
-
-En base a los plazos definidos (4 semanas) y a la estimación de horas por requisito realizada con *Project Libre*, podemos concluir que la **planificación es adecuada** para alcanzar los objetivos del proyecto. Cada sprint ha sido diseñado teniendo en cuenta la prioridad de los requisitos y la similitud entre las funcionalidades, lo que nos permite optimizar el tiempo de desarrollo y garantizar la entrega dentro del plazo previsto.
