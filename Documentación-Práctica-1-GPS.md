@@ -81,6 +81,32 @@ Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuen
 
 ---
 
+# 📝 Actas de Reuniones
+
+### 📅 **Reunión 1: 25 de septiembre**
+
+**Participantes:**  
+- José Javier Berrocal Olmeda  
+- Equipo GC01
+
+**Temas tratados:**  
+- Comentar los requisitos actuales.
+- Decisión de tecnificar menos los requisitos y eliminar aquellos que son muy técnicos y específicos.
+- En esta fase, apenas habíamos comenzado con la práctica.
+
+### 📅 **Reunión 2: 2 de octubre**
+
+**Participantes:**  
+- José Javier Berrocal Olmeda  
+- Equipo GC01
+
+**Temas tratados:**  
+- Reducir el número de requisitos y hacerlos más concretos.
+- Hacer una planificación tanto por épica como por sprint.
+- Los requisitos no funcionales se consideran implícitos en los funcionales.
+
+---
+
 # 💰 Coste del proyecto
 
 Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto, teniendo en cuenta el coste/hora de cada rol, el proyecto tendría un coste total de **3308,88€**
