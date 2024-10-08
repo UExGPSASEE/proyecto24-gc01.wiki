@@ -14,6 +14,14 @@ El equipo de trabajo está formado por:
 - **Guillermo Bermejo Babiano**
 - **Ángel Macías Barro**
 
+| Nombre                   | Rol              |
+|---------------------------|------------------|
+| Aaron Manzano Mateos       | Scrum Master     |
+| David Gordillo Burrero     | Product Owner    |
+| Guillermo Bermejo Babiano  | Developer Senior |
+| Ángel Macías Barro         | Developer Junior |
+
+
 *Los roles en nuestro equipo serán dinámicos, por lo que iremos rotando a medida que se desarrolle el proyecto*
 
 ## 🚀 Roles en el Proceso de Desarrollo
