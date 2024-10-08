@@ -11,5 +11,6 @@
 - [Servidor de Discord](https://discord.gg/xXMtZuAj)
 
 ---
+![image](https://github.com/user-attachments/assets/3885dfe1-d5d2-4469-9f2b-2d0e82bf527f)
 
 **© 2024 GC01. Todos los derechos reservados.**
