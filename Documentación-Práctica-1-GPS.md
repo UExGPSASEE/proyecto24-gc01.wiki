@@ -344,3 +344,5 @@ Se ha estimado que, teniendo un total de **73 horas** de desarrollo del proyecto
 ---
 
 # 📝 Conclusiones sobre la planificación
+
+En base a los plazos definidos (4 semanas) y a la estimación de horas por requisito realizada con *Project Libre*, podemos concluir que la **planificación es adecuada** para alcanzar los objetivos del proyecto. Cada sprint ha sido diseñado teniendo en cuenta la prioridad de los requisitos y la similitud entre las funcionalidades, lo que nos permite optimizar el tiempo de desarrollo y garantizar la entrega dentro del plazo previsto.
