@@ -16,10 +16,10 @@ El equipo de trabajo está formado por:
 
 | Nombre                   | Rol              | Coste/Hora   |
 |---------------------------|------------------|--------------|
-| David Gordillo Burrero       | Product Owner | 80 €/hora             |
+| Ángel Macías Barro       | Product Owner | 80 €/hora             |
 | Aaron Manzano Mateos     | Scrum Master | 60 €/hora              |
-| Guillermo Bermejo Babiano  | Developer Senior | 40 €/hora             |
-| Ángel Macías Barro         | Developer Junior | 40 €/hora             |
+| David Gordillo Burrero  | Developer Senior | 40 €/hora             |
+| Guillermo Bermejo Babiano         | Developer Junior | 40 €/hora             |
 
 
 *Los roles en nuestro equipo serán dinámicos, por lo que iremos rotando a medida que se desarrolle el proyecto*
