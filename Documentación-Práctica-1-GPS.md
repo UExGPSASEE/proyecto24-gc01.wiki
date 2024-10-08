@@ -16,8 +16,8 @@ El equipo de trabajo está formado por:
 
 | Nombre                   | Rol              |
 |---------------------------|------------------|
-| Aaron Manzano Mateos       | Scrum Master     |
-| David Gordillo Burrero     | Product Owner    |
+| David Gordillo Burrero       | Scrum Master     |
+| Aaron Manzano Mateos     | Product Owner    |
 | Guillermo Bermejo Babiano  | Developer Senior |
 | Ángel Macías Barro         | Developer Junior |
 
