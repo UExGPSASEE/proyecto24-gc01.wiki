@@ -61,7 +61,7 @@ Hemos decidido usar el modelo de desarrollo **Scrum** porque es un enfoque ampli
 
 # 🤝 Decisiones de equipo
 
-En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto. La justificación de los costes por hora se basa en la responsabilidad y experiencia de cada rol:
+En primer lugar, tomamos la decisión de utilizar **Scrum**, ya que es el enfoque más utilizado en la actualidad. Este marco ágil permite un entorno de desarrollo más flexible, facilitando la adaptación y cambios sobre la marcha. Su estructura promueve la colaboración continua, la mejora y la entrega incremental de valor, lo que lo convierte en una opción ideal para nuestro proyecto. La justificación de los **costes por hora** se basa en la responsabilidad y experiencia de cada rol:
 
 1. **David Gordillo Burrero (Product Owner)** – **80 €/hora**  
    Gestiona los requisitos y toma decisiones estratégicas, asegurando el valor del producto.
