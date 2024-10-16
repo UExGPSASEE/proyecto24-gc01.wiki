@@ -274,11 +274,10 @@ Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la p
 # 🎯 Requisitos épicos y sus historias de usuario
 
 #### Reproducir contenido multimedia (R1):
+- Reproducir contenido multimedia
 - Seleccionar contenido para reproducir
 - Controlar parámetros de reproducción
-- Ajustar calidad de reproducción
 - Continuar desde donde lo dejé
-- Reproducción automática
 
 #### Adición de contenido (R6):
 - Añadir nuevo contenido al catálogo (Películas y series)
