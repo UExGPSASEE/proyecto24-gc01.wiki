@@ -220,5 +220,5 @@ En la imagen, se puede observar que, a medida que avanzamos en el proyecto, las 
 
 ---
 
-### Otros diagramas:
-Todavía no se dispone de datos suficientes para generar el resto de los diagramas disponibles en JIRA (como el **Gráfico de Burn-down**, **Gráfico de Sprint** y **Gráfico de Control**), ya que el proyecto se encuentra en su etapa inicial y la ejecución de tareas no ha comenzado formalmente.
+### Otros informes:
+Todavía no se dispone de datos suficientes para generar el resto de los informes disponibles en JIRA (como el **Informe de duración de ciclo**, **Informe de frecuencia de implementación** y varios más), ya que el proyecto se encuentra en su etapa inicial y la ejecución de tareas no ha comenzado formalmente.
