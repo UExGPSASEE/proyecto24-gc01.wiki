@@ -3,15 +3,15 @@
 ## 1. Creación de la Organización y Proyecto en JIRA
 
 ### 1.1. Creación de la Organización
-- **Responsable**: [Nombre del responsable en tu equipo]
-- **Nombre de la Organización**: **GXXX-GPS24**
-- [Breve descripción de cómo se creó la organización en JIRA, pasos seguidos y ajustes realizados.]
+- **Responsable**: José Javier Berrocal Olmeda
+- **Nombre de la Organización**: **GC01-GPS24**
+- Para la creación de la organización en Jira, se ha seguido los pasos explicados en clase, que también vienen especificados en las diapositivas de la Práctica 2
 
 ### 1.2. Creación del Proyecto
-- **Responsable**: [Nombre del responsable en tu equipo]
-- **Nombre del Proyecto**: **GXXX-GPS24**
-- **Tipo de Proyecto**: [Tipo de proyecto en JIRA, por ejemplo, Kanban, Scrum.]
-- [Descripción de la configuración inicial del proyecto, incluyendo ajustes de permisos, estructura básica del proyecto.]
+- **Responsable**: Ángel Macías Barro (Sr. Blanco)
+- **Nombre del Proyecto**: **GC01-GPS24**
+- **Tipo de Proyecto**: Scrum
+- Inicialmente tenemos tenemos un proyecto básico de Scrum, donde se ha añadido la planificación que teníamos en **Project Libre**. Todos los miembros pertenecemos inicialmente al mismo equipo y tenemos la capacidad de desarrollar labores de administrador.
 
 ---
 
@@ -19,9 +19,9 @@
 
 Cada miembro del equipo es responsable de introducir ciertos requisitos en JIRA. A continuación se detalla qué requisito fue asignado a cada miembro y el proceso seguido.
 
-| 📝 **Requisito**     | 👤 **Responsable**  | 📝 **Descripción del Requisito**                                                             |
+| 📝 **Requisitos**     | 👤 **Responsable**  | 📝 **Descripción del Requisito**                                                             |
 |---------------------|---------------------|-------------------------------------------------------------------------------------------------------------|
-| **Requisito 1 (R1)** | [Nombre Miembro 1]  | Reproducción de contenido multimedia |
+| **Requisitos épicos 1 y 2 (R1 y R2)** | Aarón Manzano Mateos  | Reproducción de contenido multimedia y Adición de contenido |
 | **Requisito 2 (R6)** | [Nombre Miembro 2]  | Adición de contenido al catálogo |
 | **Requisito 3 (R7)** | [Nombre Miembro 3]  | Administración de contenido |
 | **Requisito 4 (R8)** | [Nombre Miembro 4]  | Gestión de estado del contenido |
