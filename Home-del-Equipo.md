@@ -19,7 +19,7 @@ El equipo sigue la metodología **Scrum** para el desarrollo ágil del proyecto,
 
 ## 📞 Contacto
 
-Para más información o preguntas, no dudes en unirte a nuestro [servidor de Discord](https://discord.gg/xXMtZuAj). 🌐
+Para más información o preguntas, no dudes en contactarnos por correo. 🌐
 
 ---
 
