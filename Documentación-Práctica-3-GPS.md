@@ -129,3 +129,9 @@
   - 🗓️ Planificación de subtareas en JIRA.
   - 🔍 Discusión sobre subtareas de testing.
   - 🤝 Debate sobre si una misma historia de usuario puede dividirse en distintos microservicios.
+
+---
+
+# 📝 Notas Adicionales
+test test etst etst etste 
+
