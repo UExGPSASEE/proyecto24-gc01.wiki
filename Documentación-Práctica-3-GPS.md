@@ -1,7 +1,8 @@
 # 📈 Gestión del Proyecto por Miembro del Equipo - Práctica 3
 
 ## 👤 Aarón Manzano Mateos
-**Responsable de:** Subtareas correspondientes a los sprints 1, 3 y 4 (Microservicio Additional Info).  
+**Responsable de:** Subtareas correspondientes a los sprints 1, 3 y 4 (Microservicio Additional Info).
+ 
 **Subtareas realizadas:**
 - **ST2:** 🧩 Crear lógica para registrar visualizaciones.
 - **ST9:** 🔄 Crear endpoint para registrar la última posición de reproducción.
