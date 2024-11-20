@@ -14,8 +14,6 @@
 - **ST75:** 🔍 Testing - Funcionalidad de recomendaciones.
 - **ST76:** 🔍 Testing - Obtención de reseñas.
 
-**Historias de usuario cubiertas:**
-
 ---
 
 ## 👤 Guillermo Bermejo Babiano
