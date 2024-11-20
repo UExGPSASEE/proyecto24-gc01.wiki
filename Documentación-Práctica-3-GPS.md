@@ -17,7 +17,8 @@
 ---
 
 ## 👤 Guillermo Bermejo Babiano
-**Responsable de:** Subtareas correspondientes a los sprints 1, 2, 3 y 4 (Interfaz de usuario).  
+**Responsable de:** Subtareas correspondientes a los sprints 1, 2, 3 y 4 (Interfaz de usuario).
+
 **Subtareas realizadas:**
 - **ST16:** ✏️ Crear interfaz de edición de metadatos.
 - **ST3:** 🎥 Crear e integrar componente de reproducción de contenido en React con datos del backend.
@@ -51,7 +52,8 @@
 ---
 
 ## 👤 Ángel Macías Barro
-**Responsable de:** Subtareas correspondientes a los sprints 1, 2, 3 y 4 (Microservicio Contents).  
+**Responsable de:** Subtareas correspondientes a los sprints 1, 2, 3 y 4 (Microservicio Contents).
+
 **Subtareas realizadas:**
 - **ST15:** 🔧 Implementar endpoint para actualizar metadatos.
 - **ST1:** 📦 Implementar endpoint para recuperar detalles del contenido a reproducir.
@@ -77,7 +79,8 @@
 ---
 
 ## 👤 David Gordillo Burrero
-**Responsable de:** Subtareas correspondientes al sprint 3 (Microservicio Users).  
+**Responsable de:** Subtareas correspondientes al sprint 3 (Microservicio Users).
+
 **Subtareas realizadas:**
 - **ST25:** ❤️ Crear endpoint para añadir contenido a la lista de "Favoritos".
 - **ST26:** 🔒 Crear lógica de almacenamiento para favoritos por usuario.
