@@ -4,11 +4,11 @@
 **Responsable de:** Subtareas correspondientes a los sprints 1, 3 y 4 (Microservicio Additional Info).
  
 **Subtareas realizadas:**
-- **ST2:** 🧩 Crear lógica para registrar visualizaciones.
+- **ST2:** 👁️ Crear lógica para registrar visualizaciones.
 - **ST9:** 🔄 Crear endpoint para registrar la última posición de reproducción.
 - **ST51:** ⭐ Crear endpoint para añadir calificaciones.
-- **ST42:** 🤖 Implementar lógica de recomendaciones basadas en la lista de favoritos.
-- **ST43:** 📡 Crear endpoint para obtener recomendaciones.
+- **ST42:** ✨ Implementar lógica de recomendaciones basadas en la lista de favoritos.
+- **ST43:** 📩 Crear endpoint para obtener recomendaciones.
 - **ST73:** 🔍 Testing - Registro de visualizaciones.
 - **ST74:** 🔍 Testing - Registro de última posición de reproducción.
 - **ST75:** 🔍 Testing - Funcionalidad de recomendaciones.
@@ -23,10 +23,10 @@
 - **ST16:** ✏️ Crear interfaz de edición de metadatos.
 - **ST3:** 🎥 Crear e integrar componente de reproducción de contenido en React con datos del backend.
 - **ST17:** ✔️ Implementar validación y envío de datos editados al backend.
-- **ST6:** 🎭 Crear interfaz de selección de contenido.
-- **ST7:** 🧭 Implementar navegación hacia la pantalla de reproducción.
+- **ST6:** 📄 Crear interfaz de selección de contenido.
+- **ST7:** ▶️ Implementar navegación hacia la pantalla de reproducción.
 - **ST19:** ❌ Implementar botón de eliminación y confirmar acción.
-- **ST8:** 🎮 Implementar controles para reproducción (play, pause, volumen, etc.).
+- **ST8:** 🎛️ Implementar controles para reproducción (play, pause, volumen, etc.).
 - **ST21:** 🔄 Crear controles para gestión de estados.
 - **ST10:** ▶️ Implementar lógica para reanudar contenido desde la última posición.
 - **ST48:** 🔍 Crear filtros de selección de género.
@@ -55,14 +55,14 @@
 **Responsable de:** Subtareas correspondientes a los sprints 1, 2, 3 y 4 (Microservicio Contents).
 
 **Subtareas realizadas:**
-- **ST15:** 🔧 Implementar endpoint para actualizar metadatos.
+- **ST15:** 🗂️ Implementar endpoint para actualizar metadatos.
 - **ST1:** 📦 Implementar endpoint para recuperar detalles del contenido a reproducir.
 - **ST4:** 🔍 Implementar lógica de consulta para listar el contenido disponible.
 - **ST5:** 🔍 Soporte de consulta por ID para obtener metadatos.
 - **ST18:** 🗑️ Crear endpoint para eliminar contenido.
 - **ST20:** 🔄 Crear lógica para cambiar el estado del contenido.
 - **ST47:** 🔍 Implementar lógica de filtro por géneros.
-- **ST49:** 📦 Crear endpoint para obtener la lista de géneros.
+- **ST49:** 📜 Crear endpoint para obtener la lista de géneros.
 - **ST11:** 📝 Crear endpoint para añadir nuevo contenido.
 - **ST13:** 🔄 Implementar lógica para almacenar y actualizar metadatos.
 - **ST22:** 🔍 Implementar endpoint de búsqueda por parámetros.
@@ -83,14 +83,14 @@
 
 **Subtareas realizadas:**
 - **ST25:** ❤️ Crear endpoint para añadir contenido a la lista de "Favoritos".
-- **ST26:** 🔒 Crear lógica de almacenamiento para favoritos por usuario.
+- **ST26:** ❤️ Crear lógica de almacenamiento para favoritos por usuario.
 - **ST28:** ⏱️ Crear endpoint para añadir contenido a la lista de "Ver más tarde".
-- **ST29:** 🔒 Implementar lógica de almacenamiento para lista "Ver más tarde".
+- **ST29:** 🕒 Implementar lógica de almacenamiento para lista "Ver más tarde".
 - **ST32:** 📋 Crear endpoint para listar y eliminar elementos de las listas de "Favoritos" y "Ver más tarde".
 - **ST35:** 👥 Crear endpoint para crear perfiles de usuario (Microservicio Usuarios).
 - **ST37:** 🔗 Crear lógica para asociar múltiples perfiles a una cuenta.
 - **ST39:** 🔄 Crear endpoint para el cambio de perfil de usuario.
-- **ST45:** 🔄 Crear lógica para almacenar y consultar lista "Visto recientemente".
+- **ST45:** 🕰️ Crear lógica para almacenar y consultar lista "Visto recientemente".
 - **ST66:** 🔍 Testing - Lógica de almacenamiento en lista de "Favoritos".
 - **ST67:** 🔍 Testing - Lógica de almacenamiento en lista "Ver más tarde".
 - **ST68:** 🔍 Testing - Lógica para listar y eliminar elementos de las listas "Ver más tarde" y "Favoritos".
@@ -133,6 +133,4 @@
 ---
 
 # 📝 Notas Adicionales
-- **:octocat: Workflow Commits Github:**
-
-
+- **:octocat: Workflow Commits Github:** En ciertos casos, cuando las subtareas a desarrollar dependen de un código ya implementado en la rama *develop*, se realiza primero un merge desde *develop* hacia la rama correspondiente. Esto permite incorporar los cambios existentes y trabajar sobre el código previamente desarrollado, evitando la duplicación innecesaria de programación.
