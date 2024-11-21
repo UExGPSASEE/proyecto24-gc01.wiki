@@ -25,7 +25,7 @@ El desarrollo del proyecto ha seguido una planificación iterativa basada en **S
 
 ### 📅 Planificación de las Iteraciones
 
-### Sprint 1 ⚙️:
+### ⚙️ Sprint 1
 Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
 - **Definición de los microservicios principales**: Additional Info, Contents, Users, e Interfaz Gráfica.
 - **Implementación inicial** de funcionalidades clave:
@@ -38,14 +38,14 @@ Durante esta iteración inicial, el equipo se centró en establecer las bases de
 - Diseño preliminar de la interfaz gráfica con la preparación de componentes React iniciales.
 - Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
 
-### Sprint 2 ⚙️:
+### ⚙️ Sprint 2
 En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas con la gestión del catálogo.
 - **Historias de usuario** cubiertas:
   - **HU7**: Editar metadatos.
   - **HU8**: Eliminar contenido del catálogo.
   - **HU9**: Gestionar estado del contenido.
 
-### Sprint 3 ⚙️:
+### ⚙️ Sprint 3
 Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario.
 - **Historias de usuario** cubiertas:
   - **HU10**: Buscar contenido por parámetro.
@@ -59,7 +59,7 @@ Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con 
   - **HU18**: Mostrar listo de "visto recientemente".
 - Estas funcionalidades permitieron una mayor interacción de los usuarios con el sistema, promoviendo una experiencia más dinámica y personalizada.
 
-### Sprint 4 ⚙️:
+### ⚙️ Sprint 4
 En esta última iteración, se priorizó el refinamiento del sistema y la adición de nuevas características.
 - **Historias de usuario** cubiertas:
   - **HU19**: Filtrar contenido por uno o varios géneros.
