@@ -39,30 +39,33 @@ Durante esta iteración inicial, el equipo se centró en establecer las bases de
 - Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
 
 ### Sprint 2:
-En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas con la gestión del catálogo:
-- **HU7**: Editar metadatos.
-- **HU8**: Eliminar contenido del catálogo.
-- **HU9**: Gestionar estado del contenido.
+En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas con la gestión del catálogo.
+- **Historias de usuario** cubiertas:
+  - **HU7**: Editar metadatos.
+  - **HU8**: Eliminar contenido del catálogo.
+  - **HU9**: Gestionar estado del contenido.
 
 ### Sprint 3:
-Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario:
-- **HU10**: Buscar contenido por parámetro.
-- **HU11**: Añadir contenido a favoritos.
-- **HU12**: Añadir contenido a ver más tarde.
-- **HU13**: Ver y gestionar listas de favoritos y "ver más tarde".
-- **HU14**: Crear un perfil personalizado.
-- **HU15**: Gestionar varios perfiles personalizados en una cuenta.
-- **HU16**: Cambiar de perfil.
-- **HU17**: Recibir recomendaciones personalizadas por perfil.
-- **HU18**: Mostrar listo de "visto recientemente".
+Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario.
+- **Historias de usuario** cubiertas:
+  - **HU10**: Buscar contenido por parámetro.
+  - **HU11**: Añadir contenido a favoritos.
+  - **HU12**: Añadir contenido a ver más tarde.
+  - **HU13**: Ver y gestionar listas de favoritos y "ver más tarde".
+  - **HU14**: Crear un perfil personalizado.
+  - **HU15**: Gestionar varios perfiles personalizados en una cuenta.
+  - **HU16**: Cambiar de perfil.
+  - **HU17**: Recibir recomendaciones personalizadas por perfil.
+  - **HU18**: Mostrar listo de "visto recientemente".
 - Estas funcionalidades permitieron una mayor interacción de los usuarios con el sistema, promoviendo una experiencia más dinámica y personalizada.
 
 ### Sprint 4:
-En esta última iteración, se priorizó el refinamiento del sistema y la adición de nuevas características:
-- **HU19**: Filtrar contenido por uno o varios géneros.
-- **HU20**: Ver la lista de géneros.
-- **HU21**: Calificar contenido.
-- **HU22**: Ver reseña de contenido.
+En esta última iteración, se priorizó el refinamiento del sistema y la adición de nuevas características.
+- **Historias de usuario** cubiertas:
+  - **HU19**: Filtrar contenido por uno o varios géneros.
+  - **HU20**: Ver la lista de géneros.
+  - **HU21**: Calificar contenido.
+  - **HU22**: Ver reseña de contenido.
 - Se optimizaron funcionalidades existentes y se integraron componentes finales para garantizar una experiencia completa para los usuarios.
 
 ---
