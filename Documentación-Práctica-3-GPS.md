@@ -26,11 +26,17 @@ El desarrollo del proyecto ha seguido una planificación iterativa basada en **S
 ### 📅 Planificación de las Iteraciones
 
 1. **Sprint 1**:
-   - Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
-     - Definición de los microservicios principales: **Additional Info**, **Contents**, **Users**, e **Interfaz Gráfica**.
-     - Implementación de endpoints básicos y configuración inicial del entorno de desarrollo.
-     - Diseño preliminar de la interfaz gráfica y preparación de componentes React iniciales.
-   - Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
+   Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
+- **Definición de los microservicios principales**: Additional Info, Contents, Users, e Interfaz Gráfica.
+- **Implementación inicial** de funcionalidades clave:
+  - **HU1**: Reproducir contenido multimedia.
+  - **HU2**: Seleccionar contenido para reproducir.
+  - **HU3**: Controlar parámetro de reproducción.
+  - **HU4**: Continuar desde donde lo dejé.
+  - **HU5**: Añadir nuevo contenido al catálogo.
+  - **HU6**: Asignar metadatos al contenido.
+- Diseño preliminar de la interfaz gráfica con la preparación de componentes React iniciales.
+- Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
 
 2. **Sprint 2**:
    - En esta fase, se avanzó en el desarrollo de funcionalidades clave:
