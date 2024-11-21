@@ -1,5 +1,8 @@
 # 📈 Gestión del Proyecto por Miembro del Equipo - Práctica 3
 
+## 📌 Introducción
+Este informe refleja el progreso del desarrollo del proyecto asignado en la **Práctica 3**. Se describe cómo se han gestionado las tareas mediante **JIRA**, analizando la planificación, la ejecución de las iteraciones, y las métricas obtenidas a través de los informes generados en la herramienta. Además, se detalla el aporte de cada miembro del equipo y las decisiones tomadas en las reuniones de seguimiento.
+
 ## 👤 Aarón Manzano Mateos
 **Responsable de:** Subtareas correspondientes a los sprints 1, 3 y 4 (Microservicio Additional Info).
  
