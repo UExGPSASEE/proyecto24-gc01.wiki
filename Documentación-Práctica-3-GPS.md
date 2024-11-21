@@ -25,8 +25,8 @@ El desarrollo del proyecto ha seguido una planificación iterativa basada en **S
 
 ### 📅 Planificación de las Iteraciones
 
-1. **Sprint 1**:
-   Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
+### Sprint 1:
+Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
 - **Definición de los microservicios principales**: Additional Info, Contents, Users, e Interfaz Gráfica.
 - **Implementación inicial** de funcionalidades clave:
   - **HU1**: Reproducir contenido multimedia.
@@ -38,25 +38,37 @@ El desarrollo del proyecto ha seguido una planificación iterativa basada en **S
 - Diseño preliminar de la interfaz gráfica con la preparación de componentes React iniciales.
 - Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
 
-2. **Sprint 2**:
-   - En esta fase, se avanzó en el desarrollo de funcionalidades clave:
-     - Creación de lógica interna para el manejo de datos en los microservicios.
-     - Extensión de la interfaz gráfica con más pantallas y funcionalidades básicas de interacción.
-     - Integración inicial entre la **Interfaz Gráfica** y los microservicios mediante APIs.
-     - Introducción de pruebas unitarias para las funcionalidades implementadas.
+### Sprint 2:
+En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas con la gestión del catálogo:
+- **HU7**: Editar metadatos.
+- **HU8**: Eliminar contenido del catálogo.
+- **HU9**: Gestionar estado del contenido.
+- Las tareas de gestión y retrospectiva del Sprint también se incluyeron:
+  - **MGT SPR2**: Revisión y retrospectiva del Sprint.
 
-3. **Sprint 3**:
-   - Este Sprint estuvo enfocado en consolidar las funcionalidades existentes e introducir nuevas características avanzadas:
-     - Incorporación de lógica para la gestión de usuarios y perfiles en el microservicio **Users**.
-     - Añadido de filtros y sistemas de búsqueda en el microservicio **Contents**.
-     - Mejora de la interacción en la **Interfaz Gráfica**, incluyendo controles para gestionar contenido favorito, listas de "ver más tarde", y "visto recientemente".
-     - Realización de pruebas más exhaustivas para garantizar la estabilidad del sistema.
+### Sprint 3:
+Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario:
+- **HU10**: Buscar contenido por parámetro.
+- **HU11**: Añadir contenido a favoritos.
+- **HU12**: Añadir contenido a ver más tarde.
+- **HU13**: Ver y gestionar listas de favoritos y "ver más tarde".
+- **HU14**: Crear un perfil personalizado.
+- **HU15**: Gestionar varios perfiles personalizados en una cuenta.
+- **HU16**: Cambiar de perfil.
+- **HU17**: Recibir recomendaciones personalizadas por perfil.
+- Estas funcionalidades permitieron una mayor interacción de los usuarios con el sistema, promoviendo una experiencia más dinámica y personalizada.
 
-4. **Sprint 4**:
-   - En esta última iteración, se priorizó la corrección de errores, la integración final entre los diferentes componentes, y el refinamiento del sistema:
-     - Optimización de la lógica en los microservicios y mejoras en los tiempos de respuesta.
-     - Ajustes en la interfaz gráfica para mejorar la experiencia del usuario.
-     - Pruebas finales para asegurar la funcionalidad completa y fluida de la aplicación.
+### Sprint 4:
+En esta última iteración, se priorizó el refinamiento del sistema y la adición de nuevas características:
+- **HU19**: Filtrar contenido por uno o varios géneros.
+- **HU20**: Ver la lista de géneros.
+- **HU21**: Calificar contenido.
+- **HU22**: Ver reseña de contenido.
+- También se realizaron revisiones finales del Sprint:
+  - **MGT SPR4**: Revisión del Sprint.
+- Se optimizaron funcionalidades existentes y se integraron componentes finales para garantizar una experiencia completa para los usuarios.
+
+---
 
 ### 🛠️ Herramientas Utilizadas en el Proceso
 
