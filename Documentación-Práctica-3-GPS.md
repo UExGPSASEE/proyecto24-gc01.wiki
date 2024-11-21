@@ -46,14 +46,14 @@ En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas 
 
 ### Sprint 3:
 Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario:
-- **HU10**: Buscar contenido por parámetro.
-- **HU11**: Añadir contenido a favoritos.
-- **HU12**: Añadir contenido a ver más tarde.
-- **HU13**: Ver y gestionar listas de favoritos y "ver más tarde".
-- **HU14**: Crear un perfil personalizado.
-- **HU15**: Gestionar varios perfiles personalizados en una cuenta.
-- **HU16**: Cambiar de perfil.
-- **HU17**: Recibir recomendaciones personalizadas por perfil.
+ - **HU10**: Buscar contenido por parámetro.
+ - **HU11**: Añadir contenido a favoritos.
+ - **HU12**: Añadir contenido a ver más tarde.
+ - **HU13**: Ver y gestionar listas de favoritos y "ver más tarde".
+ - **HU14**: Crear un perfil personalizado.
+ - **HU15**: Gestionar varios perfiles personalizados en una cuenta.
+ - **HU16**: Cambiar de perfil.
+ - **HU17**: Recibir recomendaciones personalizadas por perfil.
 - Estas funcionalidades permitieron una mayor interacción de los usuarios con el sistema, promoviendo una experiencia más dinámica y personalizada.
 
 ### Sprint 4:
