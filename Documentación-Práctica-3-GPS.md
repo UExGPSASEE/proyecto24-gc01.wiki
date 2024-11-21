@@ -54,6 +54,7 @@ Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con 
 - **HU15**: Gestionar varios perfiles personalizados en una cuenta.
 - **HU16**: Cambiar de perfil.
 - **HU17**: Recibir recomendaciones personalizadas por perfil.
+- **HU18**: Mostrar listo de "visto recientemente".
 - Estas funcionalidades permitieron una mayor interacción de los usuarios con el sistema, promoviendo una experiencia más dinámica y personalizada.
 
 ### Sprint 4:
