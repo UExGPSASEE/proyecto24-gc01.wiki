@@ -43,8 +43,6 @@ En esta fase, se avanzó en el desarrollo de funcionalidades clave relacionadas 
 - **HU7**: Editar metadatos.
 - **HU8**: Eliminar contenido del catálogo.
 - **HU9**: Gestionar estado del contenido.
-- Las tareas de gestión y retrospectiva del Sprint también se incluyeron:
-  - **MGT SPR2**: Revisión y retrospectiva del Sprint.
 
 ### Sprint 3:
 Este Sprint se centró en incorporar funcionalidades avanzadas relacionadas con la personalización y perfiles de usuario:
@@ -64,8 +62,6 @@ En esta última iteración, se priorizó el refinamiento del sistema y la adici�
 - **HU20**: Ver la lista de géneros.
 - **HU21**: Calificar contenido.
 - **HU22**: Ver reseña de contenido.
-- También se realizaron revisiones finales del Sprint:
-  - **MGT SPR4**: Revisión del Sprint.
 - Se optimizaron funcionalidades existentes y se integraron componentes finales para garantizar una experiencia completa para los usuarios.
 
 ---
