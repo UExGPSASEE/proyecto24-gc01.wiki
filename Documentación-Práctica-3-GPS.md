@@ -19,6 +19,55 @@ Cada miembro ha trabajado en sintonía con los demás para garantizar la integra
 
 ---
 
+## 📈 Progreso y Planificación del Desarrollo
+
+El desarrollo del proyecto ha seguido una planificación iterativa basada en **Sprints**, utilizando **JIRA** como herramienta principal para la gestión de tareas y subtareas. A continuación, se detalla cómo ha progresado el desarrollo y cómo se ha estructurado la planificación:
+
+### 📅 Planificación de las Iteraciones
+
+1. **Sprint 1**:
+   - Durante esta iteración inicial, el equipo se centró en establecer las bases del proyecto. Esto incluyó:
+     - Definición de los microservicios principales: **Additional Info**, **Contents**, **Users**, e **Interfaz Gráfica**.
+     - Implementación de endpoints básicos y configuración inicial del entorno de desarrollo.
+     - Diseño preliminar de la interfaz gráfica y preparación de componentes React iniciales.
+   - Las tareas fueron distribuidas según la especialización de cada miembro, garantizando un avance equilibrado en todas las áreas.
+
+2. **Sprint 2**:
+   - En esta fase, se avanzó en el desarrollo de funcionalidades clave:
+     - Creación de lógica interna para el manejo de datos en los microservicios.
+     - Extensión de la interfaz gráfica con más pantallas y funcionalidades básicas de interacción.
+     - Integración inicial entre la **Interfaz Gráfica** y los microservicios mediante APIs.
+     - Introducción de pruebas unitarias para las funcionalidades implementadas.
+
+3. **Sprint 3**:
+   - Este Sprint estuvo enfocado en consolidar las funcionalidades existentes e introducir nuevas características avanzadas:
+     - Incorporación de lógica para la gestión de usuarios y perfiles en el microservicio **Users**.
+     - Añadido de filtros y sistemas de búsqueda en el microservicio **Contents**.
+     - Mejora de la interacción en la **Interfaz Gráfica**, incluyendo controles para gestionar contenido favorito, listas de "ver más tarde", y "visto recientemente".
+     - Realización de pruebas más exhaustivas para garantizar la estabilidad del sistema.
+
+4. **Sprint 4**:
+   - En esta última iteración, se priorizó la corrección de errores, la integración final entre los diferentes componentes, y el refinamiento del sistema:
+     - Optimización de la lógica en los microservicios y mejoras en los tiempos de respuesta.
+     - Ajustes en la interfaz gráfica para mejorar la experiencia del usuario.
+     - Pruebas finales para asegurar la funcionalidad completa y fluida de la aplicación.
+
+### 🛠️ Herramientas Utilizadas en el Proceso
+
+- **JIRA**: Se utilizó para planificar, priorizar y realizar un seguimiento detallado de todas las subtareas. Los informes generados ayudaron a evaluar el progreso del equipo en cada iteración.
+- **GitHub**: Se empleó para la gestión del código fuente, con ramas dedicadas para cada funcionalidad específica. El uso de **GitHub Actions** permitió automatizar procesos como las pruebas y despliegues.
+- **Project Libre**: Sirvió para migrar y ajustar la planificación general, ofreciendo una visión macro del progreso del proyecto.
+
+### 📊 Análisis del Progreso
+
+- **División del Trabajo**: Cada miembro asumió la responsabilidad de su componente, lo que permitió un progreso paralelo en diferentes áreas del proyecto.
+- **Iteraciones Sucesivas**: La planificación iterativa permitió abordar de manera progresiva la complejidad del proyecto, empezando con bases sólidas y añadiendo funcionalidades más avanzadas en cada Sprint.
+- **Colaboración Activa**: Las reuniones semanales fueron fundamentales para resolver bloqueos, sincronizar avances y tomar decisiones conjuntas sobre el desarrollo.
+
+En conjunto, la combinación de una planificación estratégica, el uso de herramientas adecuadas y la dedicación del equipo ha permitido alcanzar los objetivos establecidos dentro de los plazos propuestos.
+
+---
+
 ### 📚 Subtareas cubiertas por cada miembro del equipo
 
 #### 👤 Aarón Manzano Mateos
