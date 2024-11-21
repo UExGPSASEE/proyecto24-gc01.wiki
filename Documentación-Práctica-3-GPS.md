@@ -5,7 +5,7 @@ Este informe refleja el proceso del desarrollo del proyecto. Se describe cómo s
 
 ## 🛠️ Metodología de Trabajo del Equipo
 
-Durante el desarrollo del proyecto, cada miembro del equipo se ha especializado en un componente específico, asumiendo la responsabilidad de las subtareas asociadas a dicho componente. Esto nos ha permitido maximizar la eficiencia y el enfoque en las entregas. A continuación, se detalla la asignación de componentes:
+Durante el desarrollo del proyecto, cada miembro del equipo se ha especializado en un componente específico, asumiendo la responsabilidad de las subtareas asociadas a dicho componente. Esto nos ha permitido maximizar la eficiencia y el enfoque en los Sprints. A continuación, se detalla la asignación de componentes:
 
 - **👤 Aarón Manzano Mateos**: Responsable del desarrollo del microservicio **Additional Info**, abarcando funcionalidades relacionadas con la gestión de visualizaciones, calificaciones y recomendaciones. Aarón se ha encargado tanto de la implementación de la lógica y endpoints, como del testing exhaustivo de las funcionalidades desarrolladas.
 
@@ -15,7 +15,7 @@ Durante el desarrollo del proyecto, cada miembro del equipo se ha especializado 
 
 - **👤 David Gordillo Burrero**: Responsable del microservicio **Users**, encargado de la gestión de usuarios y perfiles. Esto incluye la creación y manejo de perfiles de usuario, así como las funcionalidades relacionadas con listas de favoritos, "ver más tarde" y "visto recientemente".
 
-Cada miembro ha trabajado en sintonía con los demás para garantizar la integración fluida entre los diferentes componentes y microservicios. A través de reuniones regulares, revisiones de código y el uso de herramientas como JIRA y GitHub, hemos mantenido una colaboración efectiva y organizada durante todo el desarrollo del proyecto.
+Cada miembro ha trabajado en sintonía con los demás para garantizar la integración entre los diferentes componentes y microservicios. A través de reuniones regulares, revisiones de código y el uso de herramientas como JIRA y GitHub, hemos mantenido una colaboración efectiva y organizada durante todo el desarrollo del proyecto.
 
 ---
 
