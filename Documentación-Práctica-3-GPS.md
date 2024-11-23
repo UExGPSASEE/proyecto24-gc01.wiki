@@ -197,8 +197,7 @@ A continuación, se presenta una serie de diagramas generados a partir de JIRA, 
 
 El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante los Sprints, representando el promedio de las estimaciones totales completadas en cada iteración.
 
-![Informe de Velocidad](
-![{5EFC1A8B-8A53-4D8A-8194-675506DDB881}](https://github.com/user-attachments/assets/92a242f0-3ad4-43f8-98e2-48f83a498398)
+![Informe de Velocidad](https://github.com/user-attachments/assets/92a242f0-3ad4-43f8-98e2-48f83a498398)
 
 - **Leyenda**:
   - 🔘 **Confirmado (Barra gris)**: Representa la estimación total de trabajo planeado al inicio del Sprint.
