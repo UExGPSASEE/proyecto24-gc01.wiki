@@ -210,12 +210,16 @@ Este informe muestra una evolución positiva a lo largo de los Sprints. El equip
 
 El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante los Sprints, permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
 
+#### Informe de Trabajo Completado - Sprint 1
 ![Informe de Trabajo Completado - Sprint 1](https://github.com/user-attachments/assets/19c38ae2-f5c6-4c8c-911f-dc2504fb2104)
 
+#### Informe de Trabajo Completado - Sprint 2
 ![Informe de Trabajo Completado - Sprint 2](https://github.com/user-attachments/assets/e48b6e97-c616-4e10-adb5-d4995ae8e140)
 
+#### Informe de Trabajo Completado - Sprint 3
 ![Informe de Trabajo Completado - Sprint 3](https://github.com/user-attachments/assets/ae8372b4-33ef-497f-b560-efabb8f4c1fd)
 
+#### Informe de Trabajo Completado - Sprint 4
 ![Informe de Trabajo Completado - Sprint 4](https://github.com/user-attachments/assets/821edf6f-e403-4497-b249-16207885c033)
 
 - **Leyenda**:
@@ -230,12 +234,16 @@ Cada gráfico refleja el progreso específico de un Sprint. En general, el equip
 
 El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante los Sprints. Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
 
+#### Informe de Trabajo Pendiente - Sprint 1
 ![Informe de Trabajo Pendiente - Sprint 1](https://github.com/user-attachments/assets/db5fe3ef-a686-4729-8bae-be24fcade54e)
 
+#### Informe de Trabajo Pendiente - Sprint 2
 ![Informe de Trabajo Pendiente - Sprint 2](https://github.com/user-attachments/assets/3a90eb90-3814-4e6c-99e9-3325fd8526fd)
 
+#### Informe de Trabajo Pendiente - Sprint 3
 ![Informe de Trabajo Pendiente - Sprint 3](https://github.com/user-attachments/assets/66f086c2-27f3-4778-8928-84fb1b96a722)
 
+#### Informe de Trabajo Pendiente - Sprint 4
 ![Informe de Trabajo Pendiente - Sprint 4](https://github.com/user-attachments/assets/dcfa19ee-5a8b-4334-a3fd-b19450ae1a34)
 
 
