@@ -189,7 +189,7 @@ En conjunto, la combinación de una planificación estratégica, el uso de herra
 
 ---
 
-## 9. 📊 Informes de JIRA
+# 📊 Informes de JIRA
 
 A continuación, se presenta el **Diagrama de Flujo Acumulado** generado en JIRA, el cual refleja el estado de las tareas en los distintos estados de avance ("Por hacer", "En curso", "Listo"). Este tipo de gráfico nos permite analizar cómo evolucionan las tareas a lo largo del tiempo y si existen cuellos de botella o acumulación en alguna etapa del flujo de trabajo.
 
