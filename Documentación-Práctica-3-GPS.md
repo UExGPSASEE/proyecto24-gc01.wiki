@@ -191,19 +191,61 @@ En conjunto, la combinación de una planificación estratégica, el uso de herra
 
 # 📊 Informes de JIRA
 
-A continuación, se presenta el **Diagrama de Flujo Acumulado** generado en JIRA, el cual refleja el estado de las tareas en los distintos estados de avance ("Por hacer", "En curso", "Listo"). Este tipo de gráfico nos permite analizar cómo evolucionan las tareas a lo largo del tiempo y si existen cuellos de botella o acumulación en alguna etapa del flujo de trabajo.
+A continuación, se presenta una serie de diagramas generados a partir de JIRA, que ilustran el progreso del equipo a través de los Sprints. Estos informes permiten analizar aspectos clave como la velocidad del equipo, el trabajo completado y el trabajo pendiente, proporcionando una visión clara del desempeño y la gestión del proyecto.
 
-### Diagrama de Flujo Acumulado:
+### Informe de Velocidad:
 
-![Diagrama de Flujo Acumulado](https://github.com/user-attachments/assets/7ed2d4bf-f7da-424b-83c8-c8d600d4b22a)
+El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante los Sprints, representando el promedio de las estimaciones totales completadas en cada iteración.
+
+![Informe de Velocidad](
+![{5EFC1A8B-8A53-4D8A-8194-675506DDB881}](https://github.com/user-attachments/assets/92a242f0-3ad4-43f8-98e2-48f83a498398)
 
 - **Leyenda**:
-  - 🟪 **Por hacer**: Tareas que aún no han sido iniciadas.
-  - 🟦 **En curso**: Tareas que están en desarrollo.
-  - 🟩 **Listo**: Tareas que ya han sido completadas.
+  - 🔘 **Confirmado (Barra gris)**: Representa la estimación total de trabajo planeado al inicio del Sprint.
+  - 🟢 **Completado (Barra verde)**: Refleja el trabajo efectivamente realizado al final del Sprint.
 
 #### Análisis del Diagrama:
-En la imagen, se puede observar que, a medida que avanzamos en el proyecto, las tareas que se encuentran en la etapa de **Por hacer** han aumentado progresivamente. Aún no hay tareas en los estados de "En curso" ni "Listo", lo que indica que, hasta el momento, el trabajo planificado no ha comenzado activamente. Este patrón es normal en las primeras fases del proyecto, donde se concentra la planificación y la asignación de tareas.
+Este informe muestra una evolución positiva a lo largo de los Sprints. El equipo ha mantenido una consistencia notable entre el trabajo planeado y el completado, lo que sugiere una buena capacidad de planificación y ejecución. En algunos Sprints, el trabajo completado incluso supera lo planeado, destacando un desempeño excepcional por parte del equipo.
+
+### Informe de Trabajo Completado:
+
+El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante los Sprints, permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
+
+![Informe de Trabajo Completado - Sprint 1](https://github.com/user-attachments/assets/19c38ae2-f5c6-4c8c-911f-dc2504fb2104)
+
+![Informe de Trabajo Completado - Sprint 2](https://github.com/user-attachments/assets/e48b6e97-c616-4e10-adb5-d4995ae8e140)
+
+![Informe de Trabajo Completado - Sprint 3](https://github.com/user-attachments/assets/ae8372b4-33ef-497f-b560-efabb8f4c1fd)
+
+![Informe de Trabajo Completado - Sprint 4](https://github.com/user-attachments/assets/821edf6f-e403-4497-b249-16207885c033)
+
+- **Leyenda**:
+  - 🟢 **Línea verde (Trabajo completado)**: Representa las horas de trabajo realizadas.
+  - 🔘 **Línea gris (Directriz)**: Indica el ritmo ideal de evolución del Sprint.
+  - 🔴 **Línea roja (Alcance del trabajo)**: Muestra las horas de trabajo planificadas inicialmente.
+
+#### Análisis del Diagrama:
+Cada gráfico refleja el progreso específico de un Sprint. En general, el equipo ha mantenido un progreso alineado con la directriz ideal, completando las tareas dentro del alcance planeado. Esto denota una buena sincronización entre la planificación y la ejecución, minimizando desviaciones significativas. El éxito se refleja especialmente en los Sprints 3 y 4, donde el trabajo completado alcanzó el objetivo previsto.
+
+### Informe de Trabajo Pendiente:
+
+El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante los Sprints. Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
+
+![Informe de Trabajo Pendiente - Sprint 1](https://github.com/user-attachments/assets/db5fe3ef-a686-4729-8bae-be24fcade54e)
+
+![Informe de Trabajo Pendiente - Sprint 2](https://github.com/user-attachments/assets/3a90eb90-3814-4e6c-99e9-3325fd8526fd)
+
+![Informe de Trabajo Pendiente - Sprint 3](https://github.com/user-attachments/assets/66f086c2-27f3-4778-8928-84fb1b96a722)
+
+![Informe de Trabajo Pendiente - Sprint 4](https://github.com/user-attachments/assets/dcfa19ee-5a8b-4334-a3fd-b19450ae1a34)
+
+
+- **Leyenda**:
+  - 🔴 **Línea roja (Trabajo restante)**: Representa la cantidad de trabajo que queda por realizar.
+  - 🔘 **Línea gris (Línea de guía)**: Indica el ritmo ideal hacia la finalización del Sprint.
+
+#### Análisis del Diagrama:
+El progreso del equipo en cada Sprint refleja una reducción constante del trabajo pendiente. En la mayoría de los casos, la línea roja se acerca a la línea de guía ideal, destacando la eficiencia del equipo para cumplir con los objetivos propuestos. En los Sprints 2 y 4, se observa una alineación perfecta, lo que sugiere un enfoque metódico en la distribución y ejecución de tareas.
 
 ---
 
