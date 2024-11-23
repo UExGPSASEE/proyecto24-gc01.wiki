@@ -204,7 +204,7 @@ El Informe de Velocidad muestra la capacidad del equipo para completar trabajo d
   - 🟢 **Completado (Barra verde)**: Refleja el trabajo efectivamente realizado al final del Sprint.
 
 #### Análisis del Diagrama:
-Este informe muestra una evolución positiva a lo largo de los Sprints. El equipo ha mantenido una consistencia notable entre el trabajo planeado y el completado, lo que sugiere una buena capacidad de planificación y ejecución. En algunos Sprints, el trabajo completado incluso supera lo planeado, destacando un desempeño excepcional por parte del equipo.
+Este informe muestra una evolución positiva a lo largo de los Sprints, debido a que el trabajo planeado y completado son idénticos, por lo que se ha llevado a cabo todo el trabajo que inicialmente se tenía planificado.
 
 ### Informe de Trabajo Completado:
 
@@ -228,7 +228,7 @@ El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tarea
   - 🔴 **Línea roja (Alcance del trabajo)**: Muestra las horas de trabajo planificadas inicialmente.
 
 #### Análisis del Diagrama:
-Cada gráfico refleja el progreso específico de un Sprint. En general, el equipo ha mantenido un progreso alineado con la directriz ideal, completando las tareas dentro del alcance planeado. Esto denota una buena sincronización entre la planificación y la ejecución, minimizando desviaciones significativas. El éxito se refleja especialmente en los Sprints 3 y 4, donde el trabajo completado alcanzó el objetivo previsto.
+Cada gráfico refleja el progreso específico de un Sprint. En la mayoría de los casos, el trabajo del equipo se acumula al final del tiempo.
 
 ### Informe de Trabajo Pendiente:
 
@@ -252,7 +252,7 @@ El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por compl
   - 🔘 **Línea gris (Línea de guía)**: Indica el ritmo ideal hacia la finalización del Sprint.
 
 #### Análisis del Diagrama:
-El progreso del equipo en cada Sprint refleja una reducción constante del trabajo pendiente. En la mayoría de los casos, la línea roja se acerca a la línea de guía ideal, destacando la eficiencia del equipo para cumplir con los objetivos propuestos. En los Sprints 2 y 4, se observa una alineación perfecta, lo que sugiere un enfoque metódico en la distribución y ejecución de tareas.
+El progreso del equipo en cada Sprint refleja una reducción constante del trabajo pendiente. En la mayoría de los casos este diagrama es un espejo al diagrama de Trabajo Completado, debido a que a medida que se completa una tarea, el tiempo de esta es imputada y se marca como completada, reduciendo la cantidad de trabajo pendiente.
 
 ---
 
