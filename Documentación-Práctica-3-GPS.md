@@ -189,6 +189,24 @@ En conjunto, la combinación de una planificación estratégica, el uso de herra
 
 ---
 
+## 9. 📊 Informes de JIRA
+
+A continuación, se presenta el **Diagrama de Flujo Acumulado** generado en JIRA, el cual refleja el estado de las tareas en los distintos estados de avance ("Por hacer", "En curso", "Listo"). Este tipo de gráfico nos permite analizar cómo evolucionan las tareas a lo largo del tiempo y si existen cuellos de botella o acumulación en alguna etapa del flujo de trabajo.
+
+### Diagrama de Flujo Acumulado:
+
+![Diagrama de Flujo Acumulado](https://github.com/user-attachments/assets/7ed2d4bf-f7da-424b-83c8-c8d600d4b22a)
+
+- **Leyenda**:
+  - 🟪 **Por hacer**: Tareas que aún no han sido iniciadas.
+  - 🟦 **En curso**: Tareas que están en desarrollo.
+  - 🟩 **Listo**: Tareas que ya han sido completadas.
+
+#### Análisis del Diagrama:
+En la imagen, se puede observar que, a medida que avanzamos en el proyecto, las tareas que se encuentran en la etapa de **Por hacer** han aumentado progresivamente. Aún no hay tareas en los estados de "En curso" ni "Listo", lo que indica que, hasta el momento, el trabajo planificado no ha comenzado activamente. Este patrón es normal en las primeras fases del proyecto, donde se concentra la planificación y la asignación de tareas.
+
+---
+
 # 📝 Actas de Reunión
 
 ## 📅 Reunión 30/10/2024
