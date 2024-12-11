@@ -195,7 +195,7 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
   - (R9) Gestionar reseñas y calificaciones de los usuarios: para que los usuarios puedan ver las reseñas, primero deben estar disponibles, y esto implica una moderación para evitar reseñas inadecuadas.
 
 #### Gráfico de relaciones de dependencias entre requisitos
-![Gráfico de relaciones de dependencias entre requisitos](https://drive.google.com/file/d/10Ke4A_07RiJFiGjkMtbcaLOrtOiQbKqX/view?usp=drive_link)
+![Gráfico de relaciones de dependencias entre requisitos](https://github.com/user-attachments/assets/ba4812df-dcc0-4d02-a2c5-d47d4b592e26)
 
 ### Complementariedad
 
@@ -209,7 +209,7 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
   - (R5) Crear y gestionar perfiles personalizados: a medida que se añade nuevo contenido, la plataforma puede ajustar las recomendaciones basadas en los perfiles personalizados.
 
 #### Gráfico de relaciones de complementariedad entre requisitos
-![Gráfico de relaciones de complementariedad entre requisitos]
+![Gráfico de relaciones de complementariedad entre requisitos](https://github.com/user-attachments/assets/11bc67d7-64b8-4b6f-936b-fc26487acea4)
 
 ### Secuencia
 
@@ -224,7 +224,7 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
   - (R10) Visualizar reseñas de los usuarios: la moderación y gestión de las reseñas deben estar en marcha antes de que los usuarios puedan ver las reseñas en la plataforma.
 
 #### Gráfico de relaciones de secuencia entre requisitos
-![Gráfico de relaciones de secuencia entre requisitos]
+![Gráfico de relaciones de secuencia entre requisitos](https://github.com/user-attachments/assets/e27b3208-bcc6-4f2d-bce1-6cd0d922b828)
 
 ---
 
@@ -302,7 +302,6 @@ Suponemos un tiempo personal de **15 minutos**. 🕒
 Finalmente, como hemos indicado con anterioridad, se realizará diariamente un **Sprint Review de 15 minutos** 📝 y además, se llevarán a cabo **Sprints de 7 días**. 📅
 
 
-
 ### 🔢 Tabla de Capacidad del Equipo
 
 | Nombre   | Horas/Día | Otros proyectos | Tiempo Persona | Actividades Gestión | Horas-Esfuerzo Disponible |
@@ -319,7 +318,6 @@ Finalmente, como hemos indicado con anterioridad, se realizará diariamente un *
 # 📝 Priorización de Requisitos
 
 La priorización de los requisitos fue realizada los miembros del equipo basándose en su criterio personal. ⚖️ De acuerdo con su experiencia y juicio, los requisitos se han organizado según su importancia para el desarrollo del proyecto.
-
 
 
 ### 📊 Tabla de Priorización
@@ -355,6 +353,8 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 
 ### 🕒 Tabla de Estimación (Horas-Esfuerzo)
 
+Tabla de estimación de requisitos
+
 | Requisito   | Estimación (horas-esfuerzo) |
 |-------------|-----------------------------|
 | Requisito 1 | 10                          |
@@ -368,6 +368,16 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 | Requisito 9 | 6                           |
 | Requisito 10| 3                           |
 | **Total**   | **55**                      |
+
+---
+
+# 📊 Gráfica flujo de trabajo
+TODO
+
+---
+
+# 📊 Informes distribución de trabajo
+TODO
 
 ---
 
