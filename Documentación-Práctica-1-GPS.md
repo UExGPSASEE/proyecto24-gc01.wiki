@@ -92,31 +92,6 @@ Hemos dividido el trabajo en **4 sprints de 7 días** cada uno, teniendo en cuen
 #### Sprint 4: R9 y R10
 - Desarrollo de función de filtrado por géneros y gestión de reseñas.
 
----
-
-# 📝 Actas de Reuniones
-
-### 📅 **Reunión 1: 25 de septiembre**
-
-**Participantes:**  
-- José Javier Berrocal Olmeda  
-- Equipo GC01
-
-**Temas tratados:**  
-- Comentar los requisitos actuales.
-- Decisión de tecnificar menos los requisitos y eliminar aquellos que son muy técnicos y específicos.
-- En esta fase, apenas habíamos comenzado con la práctica.
-
-### 📅 **Reunión 2: 2 de octubre**
-
-**Participantes:**  
-- José Javier Berrocal Olmeda  
-- Equipo GC01
-
-**Temas tratados:**  
-- Reducir el número de requisitos y hacerlos más concretos.
-- Hacer una planificación tanto por épica como por sprint.
-- Los requisitos no funcionales se consideran implícitos en los funcionales.
 
 ---
 
@@ -219,6 +194,9 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
 - (R10) Visualizar reseñas de los usuarios depende de:
   - (R9) Gestionar reseñas y calificaciones de los usuarios: para que los usuarios puedan ver las reseñas, primero deben estar disponibles, y esto implica una moderación para evitar reseñas inadecuadas.
 
+#### Gráfico de relaciones de dependencias entre requisitos
+![Gráfico de relaciones de dependencias entre requisitos](https://drive.google.com/file/d/10Ke4A_07RiJFiGjkMtbcaLOrtOiQbKqX/view?usp=drive_link)
+
 ### Complementariedad
 
 - (R2) Filtrar contenido por género complementa:
@@ -229,6 +207,9 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
 
 - (R6) Añadir nuevo contenido complementa:
   - (R5) Crear y gestionar perfiles personalizados: a medida que se añade nuevo contenido, la plataforma puede ajustar las recomendaciones basadas en los perfiles personalizados.
+
+#### Gráfico de relaciones de complementariedad entre requisitos
+![Gráfico de relaciones de complementariedad entre requisitos]
 
 ### Secuencia
 
@@ -241,6 +222,9 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
 
 - (R9) Gestionar reseñas precede a:
   - (R10) Visualizar reseñas de los usuarios: la moderación y gestión de las reseñas deben estar en marcha antes de que los usuarios puedan ver las reseñas en la plataforma.
+
+#### Gráfico de relaciones de secuencia entre requisitos
+![Gráfico de relaciones de secuencia entre requisitos]
 
 ---
 
@@ -384,3 +368,29 @@ A continuación se presenta la estimación en horas-esfuerzo para cada uno de lo
 | Requisito 9 | 6                           |
 | Requisito 10| 3                           |
 | **Total**   | **55**                      |
+
+---
+
+# 📝 Actas de Reuniones
+
+### 📅 **Reunión 1: 25 de septiembre**
+
+**Participantes:**  
+- José Javier Berrocal Olmeda  
+- Equipo GC01
+
+**Temas tratados:**  
+- Comentar los requisitos actuales.
+- Decisión de tecnificar menos los requisitos y eliminar aquellos que son muy técnicos y específicos.
+- En esta fase, apenas habíamos comenzado con la práctica.
+
+### 📅 **Reunión 2: 2 de octubre**
+
+**Participantes:**  
+- José Javier Berrocal Olmeda  
+- Equipo GC01
+
+**Temas tratados:**  
+- Reducir el número de requisitos y hacerlos más concretos.
+- Hacer una planificación tanto por épica como por sprint.
+- Los requisitos no funcionales se consideran implícitos en los funcionales.
