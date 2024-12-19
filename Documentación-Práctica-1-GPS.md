@@ -371,13 +371,9 @@ Tabla de estimación de requisitos
 
 ---
 
-# 📊 Gráfica flujo de trabajo
-TODO
-
----
-
 # 📊 Informes distribución de trabajo
-TODO
+
+
 
 ---
 
