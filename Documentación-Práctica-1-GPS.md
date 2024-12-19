@@ -373,7 +373,9 @@ Tabla de estimación de requisitos
 
 # 📊 Informes distribución de trabajo
 
+![Informe de distribución de trabajo](https://github.com/user-attachments/assets/3696bff8-a57e-4064-9b3e-6239b308d557)
 
+Para todos los roles la carga de trabajo es la misma puesto que en nuestro equipo Scrum los roles son dinámicos y todos llegamos a asumimos todos los roles.
 
 ---
 
