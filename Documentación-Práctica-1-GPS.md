@@ -438,6 +438,33 @@ Para todos los roles la carga de trabajo es la misma puesto que en nuestro equip
 
 ---
 
+# 📊 Gráfica flujo de trabajo del proyecto
+
+![Gráfica flujo de trabajo](https://github.com/user-attachments/assets/12b3e5a8-8756-4b8b-a590-4902ea478bd9)
+
+El desarrollo del Proyecto Toniflix sigue la metodología SCRUM, dividido en 4 sprints con las siguientes etapas clave:
+
+1. **Sprint Planning:** Planificación del sprint.
+2. **Desarrollo de Requisitos:** Implementación de los requisitos.
+3. **Sprint Review:** Revisión de los resultados del producto.
+4. **Sprint Retrospective:** Reflexión y mejoras del proceso de desarrollo.
+
+## Detalle por Sprint
+
+### Sprint 1
+- **Requisitos:** Requisito 1, Requisito 6
+
+### Sprint 2
+- **Requisitos:** Requisito 7, Requisito 8
+
+### Sprint 3
+- **Requisitos:** Requisito 3, Requisito 4, Requisito 5
+
+### Sprint 4
+- **Requisitos:** Requisito 9, Requisito 10
+
+---
+
 # 📝 Actas de Reuniones
 
 ### 📅 **Reunión 1: 25 de septiembre**
