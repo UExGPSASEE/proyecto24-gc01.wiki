@@ -117,45 +117,104 @@ El producto a desarrollar consiste en un sistema, basado en microservicios y com
 
 ## Requisitos Funcionales
 
-1. **Reproducir contenido multimedia**  
-   Actor: Usuario consumidor  
-   El usuario debe poder reproducir películas, series o documentales en su dispositivo (móvil, tablet, TV, ordenador, etc.).
+### 1. **Reproducir contenido multimedia**
+**Actor:** Usuario consumidor  
+El usuario debe poder reproducir películas, series o documentales en su dispositivo (móvil, tablet, TV, ordenador, etc.).
 
-2. **Filtrar contenido por género**  
-   Actor: Usuario consumidor  
-   El usuario debe poder filtrar contenido según el género deseado (comedia, acción, terror, etc.).
+**Criterios de Aceptación:**
+- El usuario puede iniciar la reproducción de contenido en cualquier dispositivo compatible.
+- El contenido sigue disponible desde donde el usuario pausó anteriormente.
 
-3. **Buscar contenido por título, actores o directores**  
-   Actor: Usuario consumidor  
-   El usuario debe poder realizar búsquedas por título, actores o directores.
 
-4. **Añadir contenido a "Favoritos" o "Ver más tarde"**  
-   Actor: Usuario consumidor  
-   El usuario debe poder marcar contenido y agregarlo a una lista personal para verlo más tarde.
+### 2. **Filtrar contenido por género**
+**Actor:** Usuario consumidor  
+El usuario debe poder filtrar contenido según el género deseado (comedia, acción, terror, etc.).
 
-5. **Crear y gestionar perfiles personalizados**  
-   Actor: Usuario consumidor  
-   El usuario debe poder crear diferentes perfiles dentro de una cuenta, con recomendaciones y listas personalizadas.
+**Criterios de Aceptación:**
+- El usuario puede seleccionar uno o varios géneros para filtrar el contenido.
+- Solo se muestra contenido que corresponde a los géneros seleccionados.
+- El filtro persiste hasta que el usuario lo restablece o modifica.
+- Los resultados se actualizan inmediatamente después de aplicar el filtro.
 
-6. **Añadir nuevo contenido**  
-   Actor: Gestor de contenidos  
-   El gestor debe poder agregar nuevo contenido a la plataforma, con detalles como título, sinopsis, géneros, imágenes, etc.
 
-7. **Editar información del contenido existente**  
-   Actor: Gestor de contenidos  
-   El gestor debe poder actualizar la información de contenido existente (descripciones, actores, portadas, etc.).
+### 3. **Buscar contenido por título, actores o directores**
+**Actor:** Usuario consumidor  
+El usuario debe poder realizar búsquedas por título, actores o directores.
 
-8. **Eliminar contenido obsoleto o no disponible**  
-   Actor: Gestor de contenidos  
-   El gestor debe poder eliminar contenido que ya no esté disponible en la plataforma.
+**Criterios de Aceptación:**
+- El usuario puede ingresar un título, nombre de actor o director en un campo de búsqueda.
+- Los resultados se muestran ordenados por relevancia.
+- Si no hay resultados, el sistema muestra un mensaje indicando que no se encontró contenido.
 
-9. **Gestionar reseñas y calificaciones de los usuarios**  
-   Actor: Gestor de contenidos  
-   El gestor debe poder moderar y eliminar reseñas inapropiadas.
 
-10. **Visualizar reseñas de los usuarios**  
-   Actor: Usuario consumidor  
-   Los usuarios deben poder ver las reseñas y calificaciones de otros usuarios sobre el contenido.
+### 4. **Añadir contenido a "Favoritos" o "Ver más tarde"**
+**Actor:** Usuario consumidor  
+El usuario debe poder marcar contenido y agregarlo a una lista personal para verlo más tarde.
+
+**Criterios de Aceptación:**
+- El usuario puede agregar contenido a las listas de "Favoritos" o "Ver más tarde".
+- El contenido marcado se refleja en la lista correspondiente de forma inmediata.
+- El usuario puede eliminar contenido de estas listas en cualquier momento.
+
+
+### 5. **Crear y gestionar perfiles personalizados**
+**Actor:** Usuario consumidor  
+El usuario debe poder crear diferentes perfiles dentro de una cuenta, con recomendaciones y listas personalizadas.
+
+**Criterios de Aceptación:**
+- El usuario puede crear hasta un número máximo predefinido de perfiles por cuenta.
+- Cada perfil tiene su propia lista de favoritos, historial y recomendaciones.
+- El usuario puede editar el nombre y el avatar del perfil.
+- Es posible eliminar perfiles, salvo el perfil principal asociado a la cuenta.
+
+
+### 6. **Añadir nuevo contenido**
+**Actor:** Gestor de contenidos  
+El gestor debe poder agregar nuevo contenido a la plataforma, con detalles como título, sinopsis, géneros, imágenes, etc.
+
+**Criterios de Aceptación:**
+- El gestor puede ingresar todos los detalles del contenido a través de un formulario.
+- El sistema valida que los campos requeridos estén completos antes de guardar.
+- El contenido agregado se muestra inmediatamente en el catálogo disponible para los usuarios.
+- El gestor recibe una confirmación al añadir contenido con éxito.
+
+
+### 7. **Editar información del contenido existente**
+**Actor:** Gestor de contenidos  
+El gestor debe poder actualizar la información de contenido existente (descripciones, actores, portadas, etc.).
+
+**Criterios de Aceptación:**
+- El gestor puede modificar cualquier campo editable del contenido.
+- Los cambios se reflejan en el catálogo inmediatamente después de ser guardados.
+- El sistema registra un historial de cambios asociados a cada contenido.
+
+
+### 8. **Eliminar contenido obsoleto o no disponible**
+**Actor:** Gestor de contenidos  
+El gestor debe poder eliminar contenido que ya no esté disponible en la plataforma.
+
+**Criterios de Aceptación:**
+- El gestor puede seleccionar contenido y eliminarlo de la plataforma.
+- El contenido eliminado ya no está disponible para los usuarios.
+
+
+### 9. **Gestionar reseñas y calificaciones de los usuarios**
+**Actor:** Gestor de contenidos  
+El gestor debe poder moderar y eliminar reseñas inapropiadas.
+
+**Criterios de Aceptación:**
+- El gestor puede visualizar todas las reseñas y calificaciones realizadas por los usuarios.
+- Es posible eliminar reseñas hechas por usuarios.
+
+
+### 10. **Visualizar reseñas de los usuarios**
+**Actor:** Usuario consumidor  
+Los usuarios deben poder ver las reseñas y calificaciones de otros usuarios sobre el contenido.
+
+**Criterios de Aceptación:**
+- El usuario puede ver una lista de reseñas y calificaciones en la página del contenido.
+- El sistema muestra un promedio de calificaciones basado en todas las evaluaciones.
+- Si no hay reseñas disponibles, se muestra un mensaje indicando que aún no hay opiniones para ese contenido.
 
 ## Requisitos No Funcionales
 
