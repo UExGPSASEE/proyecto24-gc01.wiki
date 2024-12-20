@@ -297,7 +297,7 @@ Estos requisitos épicos se caracterizan por abarcar múltiples aspectos de la p
 
 # 🧠 Cálculo de Capacidad del Equipo
 
-Teniendo en cuenta que se invierten de media **5 horas diarias** en tareas relacionadas con la universidad y que son **5 asignaturas**, se obtienen aproximadamente **2 horas diarias** dedicadas a **GPS**. 📚  
+Teniendo en cuenta que se invierten de media **5 horas diarias** en tareas relacionadas con la universidad y que son **5 asignaturas**, se obtienen aproximadamente **2,5 horas diarias** dedicadas a **GPS**. 📚  
 Suponemos un tiempo personal de **15 minutos**. 🕒  
 Finalmente, como hemos indicado con anterioridad, se realizará diariamente un **Sprint Review de 15 minutos** 📝 y además, se llevarán a cabo **Sprints de 7 días**. 📅
 
@@ -306,12 +306,12 @@ Finalmente, como hemos indicado con anterioridad, se realizará diariamente un *
 
 | Nombre   | Horas/Día | Otros proyectos | Tiempo Persona | Actividades Gestión | Horas-Esfuerzo Disponible |
 |----------|-----------|-----------------|----------------|---------------------|---------------------------|
-| Aaron    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
-| David    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
-| Guillermo   | 5         | 3               | 0.25           | 0.25                | 1.5                       |
-| Ángel    | 5         | 3               | 0.25           | 0.25                | 1.5                       |
-| **Total/Día** |           |                 |                |                     | **6**                      |
-| **Total/Sprint (7 días)** |           |                 |                |                     | **42**                     |
+| Aaron    | 5         | 3               | 0.25           | 0.25                | 2                       |
+| David    | 5         | 3               | 0.25           | 0.25                | 2                       |
+| Guillermo   | 5         | 3               | 0.25           | 0.25                | 2                       |
+| Ángel    | 5         | 3               | 0.25           | 0.25                | 2                       |
+| **Total/Día** |           |                 |                |                     | **8**                      |
+| **Total/Sprint (7 días)** |           |                 |                |                     | **44**                     |
 
 ---
 
