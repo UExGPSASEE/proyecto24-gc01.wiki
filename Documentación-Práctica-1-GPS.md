@@ -304,12 +304,12 @@ Finalmente, como hemos indicado con anterioridad, se realizará diariamente un *
 
 ### 🔢 Tabla de Capacidad del Equipo
 
-| Nombre   | Horas/Día | Otros proyectos | Tiempo Persona | Actividades Gestión | Horas-Esfuerzo Disponible |
+| Nombre   | Horas/Día | Otros proyectos | Tiempo Personal | Actividades Gestión | Horas-Esfuerzo Disponible |
 |----------|-----------|-----------------|----------------|---------------------|---------------------------|
-| Aaron    | 5         | 3               | 0.25           | 0.25                | 2                       |
-| David    | 5         | 3               | 0.25           | 0.25                | 2                       |
-| Guillermo   | 5         | 3               | 0.25           | 0.25                | 2                       |
-| Ángel    | 5         | 3               | 0.25           | 0.25                | 2                       |
+| Aaron    | 5         | 2.5               | 0.25           | 0.25                | 2                       |
+| David    | 5         | 2.5               | 0.25           | 0.25                | 2                       |
+| Guillermo   | 5         | 2.5               | 0.25           | 0.25                | 2                       |
+| Ángel    | 5         | 2.5               | 0.25           | 0.25                | 2                       |
 | **Total/Día** |           |                 |                |                     | **8**                      |
 | **Total/Sprint (7 días)** |           |                 |                |                     | **44**                     |
 
