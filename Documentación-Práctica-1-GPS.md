@@ -449,20 +449,6 @@ El desarrollo del Proyecto Toniflix sigue la metodología SCRUM, dividido en 4 s
 3. **Sprint Review:** Revisión de los resultados del producto.
 4. **Sprint Retrospective:** Reflexión y mejoras del proceso de desarrollo.
 
-## Detalle por Sprint
-
-### Sprint 1
-- **Requisitos:** Requisito 1, Requisito 6
-
-### Sprint 2
-- **Requisitos:** Requisito 7, Requisito 8
-
-### Sprint 3
-- **Requisitos:** Requisito 3, Requisito 4, Requisito 5
-
-### Sprint 4
-- **Requisitos:** Requisito 9, Requisito 10
-
 ---
 
 # 📝 Actas de Reuniones
